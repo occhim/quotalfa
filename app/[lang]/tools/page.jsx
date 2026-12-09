@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { PositionSize, Expectancy, Compound, Drawdown } from '@/components/Calculators';
 import { meta } from '@/lib/seo';
+import { tools, toolHref } from '@/lib/tools';
 
 export async function generateMetadata({ params }) {
   const { lang } = await params;
@@ -36,6 +37,18 @@ export default async function Tools({ params }) {
         <Compound lang={lang} />
         <Drawdown lang={lang} />
       </div>
+
+      <section className="mt-12">
+        <h2 className="h2 mb-6">{it ? 'Guide complete ai calcolatori' : 'Full calculator guides'}</h2>
+        <div className="grid gap-4 sm:grid-cols-2">
+          {tools.map((t) => (
+            <Link key={t.key} href={toolHref(lang, t)} className="card block p-5 transition hover:border-brand">
+              <p className="font-display text-lg">{t[lang].name} →</p>
+              <p className="mt-1.5 text-sm text-mute">{t[lang].description}</p>
+            </Link>
+          ))}
+        </div>
+      </section>
 
       <section className="card mt-16 grid gap-6 p-7 sm:p-10 md:grid-cols-[1fr_auto] md:items-center">
         <div>

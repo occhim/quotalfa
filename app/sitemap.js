@@ -1,6 +1,7 @@
 import { getPosts } from '@/lib/posts';
 import { getEAs } from '@/lib/ea';
 import { site } from '@/lib/site';
+import { tools } from '@/lib/tools';
 
 export default function sitemap() {
   const statics = ['', '/blog', '/resources', '/resources/glossary', '/tools', '/ea', '/checklist', '/about', '/contact', '/legal'];
@@ -12,6 +13,12 @@ export default function sitemap() {
         url: `${site.url}/${lang}${p}`, changeFrequency: p === '' || p === '/blog' ? 'daily' : 'monthly',
         priority: p === '' ? 1 : 0.7,
         alternates: { languages: { [lang]: `${site.url}/${lang}${p}`, [other]: `${site.url}/${other}${p}` } },
+      });
+    }
+    for (const t of tools) {
+      out.push({
+        url: `${site.url}/${lang}/tools/${t.slug[lang]}`, changeFrequency: 'monthly', priority: 0.9,
+        alternates: { languages: { [lang]: `${site.url}/${lang}/tools/${t.slug[lang]}`, [other]: `${site.url}/${other}/tools/${t.slug[other]}` } },
       });
     }
     const others = getPosts(other);
