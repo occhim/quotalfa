@@ -4,6 +4,7 @@ import { Montserrat, Inter, JetBrains_Mono } from 'next/font/google';
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
 import { site } from '@/lib/site';
+import { Analytics } from '@vercel/analytics/next';
 
 const display = Montserrat({ subsets: ['latin'], weight: ['500', '600', '700'], variable: '--font-display', display: 'swap' });
 const sans = Inter({ subsets: ['latin'], variable: '--font-sans', display: 'swap' });
@@ -30,6 +31,7 @@ export default async function RootLayout({ children, params }) {
         <Header lang={lang} />
         <main id="main">{children}</main>
         <Footer lang={lang} />
+        <Analytics />
       </body>
     </html>
   );

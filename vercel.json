@@ -1,1 +1,1 @@
-{"name":"quotalfa"}
+{"crons":[{"path":"/api/indexnow","schedule":"20 6 * * *"}],"name":"quotalfa"}
