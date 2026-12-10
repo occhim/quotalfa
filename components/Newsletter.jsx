@@ -1,7 +1,7 @@
 'use client';
 import { useState } from 'react';
 
-export default function Newsletter({ lang, compact = false }) {
+export default function Newsletter({ lang, compact = false, dark = false }) {
   const it = lang === 'it';
   const [email, setEmail] = useState('');
   const [ok, setOk] = useState(false);
@@ -33,19 +33,19 @@ export default function Newsletter({ lang, compact = false }) {
       <div className={`flex gap-2 ${compact ? 'flex-col' : 'flex-col sm:flex-row'}`}>
         <label className="sr-only" htmlFor={`em-${compact ? 'c' : 'f'}`}>Email</label>
         <input id={`em-${compact ? 'c' : 'f'}`} type="email" required autoComplete="email" value={email}
-          onChange={(e) => setEmail(e.target.value)} placeholder={it ? 'La tua email' : 'Your email'} className="field" />
-        <button className="btn whitespace-nowrap" disabled={state === 'loading'}>
+          onChange={(e) => setEmail(e.target.value)} placeholder={it ? 'La tua email' : 'Your email'} className={`field ${dark ? '!border-white/20 !bg-white/10 !text-white placeholder:!text-nightmute' : ''}`} />
+        <button className={`btn whitespace-nowrap ${dark ? '!bg-none !bg-white !text-night !shadow-none' : ''}`} disabled={state === 'loading'}>
           {state === 'loading' ? '…' : it ? 'Scarica la checklist' : 'Get the checklist'}
         </button>
       </div>
-      <label className="mt-3 flex items-start gap-2 text-xs text-mute">
-        <input type="checkbox" checked={ok} onChange={(e) => setOk(e.target.checked)} className="mt-0.5 accent-[#1FD1A5]" />
+      <label className={`mt-3 flex items-start gap-2 text-xs ${dark ? 'text-nightmute' : 'text-mute'}`}>
+        <input type="checkbox" checked={ok} onChange={(e) => setOk(e.target.checked)} className="mt-0.5 h-4 w-4 accent-[#1E5EFF]" />
         <span>
           {it ? 'Acconsento a ricevere la checklist e la newsletter di QuotAlfa. Mi cancello quando voglio. ' : 'I agree to receive the checklist and the QuotAlfa newsletter. I can unsubscribe anytime. '}
-          <a className="underline hover:text-brand" href={`/${lang}/legal#privacy`}>Privacy</a>
+          <a className={`underline ${dark ? 'hover:text-white' : 'hover:text-brand'}`} href={`/${lang}/legal#privacy`}>Privacy</a>
         </span>
       </label>
-      <p role="alert" className="mt-2 min-h-[1.25rem] text-xs text-down">{err}</p>
+      <p role="alert" className={`mt-2 min-h-[1.25rem] text-xs ${dark ? 'text-[#FF8A8E]' : 'text-down'}`}>{err}</p>
     </form>
   );
 }

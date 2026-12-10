@@ -36,8 +36,8 @@ export default function HeroCalc({ lang }) {
   return (
     <div className="card overflow-hidden">
       <div className="flex items-center justify-between border-b border-line px-5 py-3">
-        <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-mute">{it ? 'Calcolatore · position size' : 'Calculator · position size'}</p>
-        <span className="h-2 w-2 rounded-full bg-brand" aria-hidden="true" />
+        <p className="text-sm font-bold text-text">{it ? 'Calcolatore · position size' : 'Calculator · position size'}</p>
+        <span className="rounded-full bg-[#E6F8F2] px-2.5 py-1 text-xs font-bold text-[#0B7F65]">Live</span>
       </div>
       <div className="grid grid-cols-2 gap-4 p-5">
         <Input id="hc-cap" label={it ? 'Capitale' : 'Account'} value={cap} onChange={setCap} />
@@ -45,9 +45,9 @@ export default function HeroCalc({ lang }) {
         <Input id="hc-entry" label={it ? 'Ingresso' : 'Entry'} value={entry} onChange={setEntry} />
         <Input id="hc-stop" label="Stop loss" value={stop} onChange={setStop} />
       </div>
-      <div className="border-t border-line bg-ink/60 px-5 py-5" aria-live="polite">
+      <div className="m-4 rounded-[16px] bg-night px-5 py-5 text-white [&_.label]:text-nightmute [&_.text-mute]:text-nightmute [&_.text-text]:text-white" aria-live="polite">
         <p className="label">{it ? 'Unità da acquistare' : 'Units to buy'}</p>
-        <p className="num text-5xl font-medium leading-none text-brand">{units.toLocaleString(loc)}</p>
+        <p className="font-display text-5xl font-extrabold leading-none tracking-[-0.03em] text-white">{units.toLocaleString(loc)}</p>
         <dl className="mt-5 grid grid-cols-3 gap-3 text-sm">
           <div>
             <dt className="text-xs text-mute">{it ? 'Perdita se scatta lo stop' : 'Loss if stopped'}</dt>
@@ -59,7 +59,7 @@ export default function HeroCalc({ lang }) {
           </div>
           <div>
             <dt className="text-xs text-mute">{it ? 'Quota del capitale' : 'Share of account'}</dt>
-            <dd className={`num mt-1 ${share > 1 ? 'text-down' : 'text-text'}`}>{fmt(share * 100, 1)}%</dd>
+            <dd className={`num mt-1 ${share > 1 ? 'text-[#FF8A8E]' : 'text-text'}`}>{fmt(share * 100, 1)}%</dd>
           </div>
         </dl>
         <p className="num mt-5 text-xs text-mute">
@@ -68,7 +68,7 @@ export default function HeroCalc({ lang }) {
       </div>
       <div className="flex flex-wrap items-center justify-between gap-3 border-t border-line px-5 py-3 text-sm">
         <span className="text-mute">{it ? 'Altri 3 calcolatori, senza registrazione' : '3 more calculators, no sign-up'}</span>
-        <Link href={`/${lang}/tools`} className="text-brand hover:underline">{it ? 'Apri gli strumenti →' : 'Open the tools →'}</Link>
+        <Link href={`/${lang}/tools`} className="font-bold text-brand hover:underline">{it ? 'Apri gli strumenti →' : 'Open the tools →'}</Link>
       </div>
     </div>
   );

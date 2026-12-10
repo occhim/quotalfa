@@ -86,51 +86,107 @@ export default async function Home({ params }) {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <section className="border-b border-line">
-        <div className="wrap grid items-center gap-12 py-14 lg:grid-cols-[1.05fr_0.95fr] lg:py-20">
+      <section className="night -mt-px pb-28">
+        <div className="glow-blue -right-44 -top-64 h-[980px] w-[980px]" aria-hidden="true" />
+        <div className="glow-teal right-[18%] top-28 h-[620px] w-[620px]" aria-hidden="true" />
+        <div className="night-grid" aria-hidden="true" />
+        <div className="wrap relative grid items-center gap-14 pt-16 lg:grid-cols-[1fr_1fr] lg:pt-24">
           <div>
-            <p className="eyebrow">{it ? 'Finanza personale · Trading · Expert Advisor' : 'Personal finance · Trading · Expert Advisors'}</p>
-            <h1 className="h1 mt-5">
-              {it ? <>Prima il rischio.<br /><span className="text-grad">Poi il rendimento.</span></> : <>Risk first.<br /><span className="text-grad">Return second.</span></>}
+            <span className="chip-glass">
+              <span className="rounded-full bg-teal px-2.5 py-0.5 text-xs font-bold text-[#052019]">{it ? 'Gratis' : 'Free'}</span>
+              {it ? '4 calcolatori di rischio, senza registrazione' : '4 risk calculators, no sign-up'}
+            </span>
+            <h1 className="mt-7 font-display text-5xl font-extrabold leading-[1.0] tracking-[-0.045em] sm:text-6xl lg:text-[4.75rem]">
+              {it ? <>Fai trading con i numeri, <span className="text-grad">non con l’istinto.</span></> : <>Trade by the numbers, <span className="text-grad">not by instinct.</span></>}
             </h1>
-            <p className="mt-6 max-w-xl text-lg text-soft">
+            <p className="mt-7 max-w-xl text-lg leading-relaxed text-nightmute sm:text-xl">
               {it
-                ? 'Guide, formule e calcolatori per proteggere il capitale, investirlo con metodo e fare trading con regole misurabili. Niente segnali, niente promesse: numeri che puoi verificare da solo.'
-                : 'Guides, formulas and calculators to protect capital, invest it with method and trade by measurable rules. No signals, no promises: numbers you can check yourself.'}
+                ? 'Calcolatori, guide e schede di Expert Advisor per gestire il rischio come un professionista. Formule in chiaro, zero promesse.'
+                : 'Calculators, guides and Expert Advisor fact sheets to manage risk like a professional. Formulas in plain view, zero promises.'}
             </p>
-            <div className="mt-8 flex flex-wrap gap-3">
-              <a href="#paths" className="btn">{it ? 'Da dove iniziare' : 'Where to start'} ↓</a>
-              <Link href={`/${lang}/checklist`} className="btn-ghost">{it ? 'Checklist pre-trade gratuita' : 'Free pre-trade checklist'}</Link>
+            <div className="mt-9 flex flex-wrap gap-3">
+              <Link href={`/${lang}/tools`} className="btn !min-h-[56px] !px-7 !text-base">{it ? 'Calcola il tuo rischio' : 'Calculate your risk'} →</Link>
+              <a href="#paths" className="btn-glass !min-h-[56px] !px-7 !text-base">{it ? 'Da dove iniziare' : 'Where to start'}</a>
             </div>
-            <ul className="num mt-10 flex flex-wrap gap-x-8 gap-y-3 text-sm text-mute">
-              <li><span className="text-text">{posts.length}</span> {it ? 'guide' : 'guides'}</li>
-              <li><span className="text-text">4</span> {it ? 'calcolatori' : 'calculators'}</li>
-              <li><span className="text-text">0</span> {it ? 'link di affiliazione' : 'affiliate links'}</li>
+            <ul className="mt-11 flex flex-wrap gap-x-10 gap-y-4 text-sm text-nightmute">
+              <li><span className="block text-2xl font-extrabold text-white">{posts.length}</span>{it ? 'guide pubblicate' : 'guides published'}</li>
+              <li><span className="block text-2xl font-extrabold text-white">{it ? '1 al giorno' : '1 a day'}</span>{it ? 'nuovi articoli' : 'new articles'}</li>
+              <li><span className="block text-2xl font-extrabold text-white">0</span>{it ? 'link di affiliazione' : 'affiliate links'}</li>
             </ul>
           </div>
-          <HeroCalc lang={lang} />
+
+          <div className="relative lg:pb-24">
+            <div className="overflow-hidden rounded-[22px] bg-panel text-text shadow-[0_40px_100px_rgba(0,0,0,0.5)]">
+              <div className="flex items-center gap-2 border-b border-line px-5 py-3.5">
+                <span className="h-3 w-3 rounded-full bg-[#FF6B6B]" /><span className="h-3 w-3 rounded-full bg-[#FFC24B]" /><span className="h-3 w-3 rounded-full bg-[#2BD68F]" />
+                <span className="ml-3 truncate text-xs text-mute">quotalfa.com/{lang}/tools</span>
+              </div>
+              <div className="[&>div]:rounded-none [&>div]:border-0 [&>div]:shadow-none"><HeroCalc lang={lang} /></div>
+            </div>
+            <div className="float-slow absolute -bottom-20 -left-16 hidden w-[280px] rounded-[20px] bg-panel p-5 text-text shadow-[0_30px_80px_rgba(0,0,0,0.45)] lg:block">
+              <p className="text-xs text-mute">{it ? 'Interesse composto · 200 €/mese' : 'Compound interest · 200/month'}</p>
+              <p className="mt-1 text-2xl font-extrabold tracking-[-0.02em]">82.207 <span className="text-[13px] font-bold text-up">{it ? 'in 20 anni' : 'in 20 years'}</span></p>
+              <svg viewBox="0 0 300 140" className="mt-2 h-auto w-full" aria-hidden="true">
+                <polyline fill="none" stroke="#CBD5E3" strokeWidth="2" strokeDasharray="4 4" points="10,130 24,126.8 38,123.6 52,120.4 66,117.2 80,113.9 94,110.7 108,107.5 122,104.3 136,101.1 150,97.9 164,94.7 178,91.5 192,88.3 206,85 220,81.8 234,78.6 248,75.4 262,72.2 276,69 290,65.8" />
+                <polyline fill="none" stroke="#1E5EFF" strokeWidth="3" strokeLinecap="round" points="10,130 24,126.7 38,123.3 52,119.6 66,115.8 80,111.8 94,107.6 108,103.2 122,98.5 136,93.6 150,88.4 164,83 178,77.3 192,71.4 206,65.1 220,58.5 234,51.5 248,44.2 262,36.5 276,28.5 290,20" />
+              </svg>
+              <p className="text-[11px] text-mute">{it ? 'Tratteggio: totale versato (48.000). Rendimento ipotetico 5% annuo.' : 'Dashed: total paid in (48,000). Hypothetical 5% a year.'}</p>
+            </div>
+            <div className="float-slower absolute -right-6 -top-14 hidden rounded-[14px] border border-white/25 bg-white/10 px-4 py-3 backdrop-blur lg:block">
+              <p className="text-[11px] text-nightmute">Expectancy</p>
+              <p className="text-xl font-extrabold text-[#1FD1A5]">+0,20 R</p>
+            </div>
+          </div>
         </div>
       </section>
 
-      <section className="wrap py-16">
+      <section className="wrap relative -mt-14">
+        <div className="grid gap-5 lg:grid-cols-3">
+          <div className="card p-8 shadow-lift lg:col-span-2">
+            <p className="eyebrow">{it ? 'Drawdown e recupero' : 'Drawdown and recovery'}</p>
+            <h2 className="mt-2 font-display text-3xl font-extrabold leading-tight tracking-[-0.035em]">
+              {it ? 'Perdere il 50% richiede il +100% per tornare in pari.' : 'Losing 50% takes a 100% gain to get back to even.'}
+            </h2>
+            <div className="mt-6 flex h-40 items-end gap-3">
+              {[[10, 11.1, '#DCE3EE'], [20, 25, '#B9C8E6'], [30, 42.9, '#8FAAE6'], [40, 66.7, '#5C86F0'], [50, 100, '#1E5EFF']].map(([d, g, c]) => (
+                <div key={d} className="flex h-full flex-1 flex-col justify-end gap-2">
+                  <div className="rounded-[10px]" style={{ height: `${(g / 150) * 100}%`, background: c }} />
+                  <span className="text-center text-xs text-mute">−{d}% → +{String(g).replace('.', it ? ',' : '.')}%</span>
+                </div>
+              ))}
+            </div>
+            <Link href={`/${lang}/tools/${it ? 'calcolatore-drawdown-recupero' : 'drawdown-recovery-calculator'}`} className="mt-6 inline-block text-sm font-bold text-brand hover:underline">{it ? 'Apri il calcolatore di drawdown →' : 'Open the drawdown calculator →'}</Link>
+          </div>
+          <div className="rounded-[22px] bg-gradient-to-br from-[#12C29A] to-[#0B7F65] p-8 text-white shadow-[0_20px_60px_rgba(18,194,154,0.25)]">
+            <p className="text-[13px] font-bold text-[#D3FFF2]">Expectancy</p>
+            <p className="mt-5 font-display text-6xl font-extrabold leading-none tracking-[-0.04em]">33,3%</p>
+            <p className="mt-4 text-base leading-relaxed text-[#E8FFF8]">
+              {it ? 'Il win rate minimo per guadagnare con un rapporto rischio/rendimento di 1 a 2.' : 'The minimum win rate to make money with a 1:2 risk/reward ratio.'}
+            </p>
+            <Link href={`/${lang}/tools/${it ? 'calcolatore-expectancy-trading' : 'trading-expectancy-calculator'}`} className="mt-6 inline-block font-bold text-white hover:underline">{it ? 'Prova il calcolatore →' : 'Try the calculator →'}</Link>
+          </div>
+        </div>
+      </section>
+
+      <section className="wrap py-24">
         <div className="max-w-2xl">
           <p className="eyebrow">{it ? 'Il metodo in quattro righe' : 'The method in four lines'}</p>
-          <h2 className="h2 mt-3">{it ? 'Le formule dietro ogni decisione' : 'The formulas behind every decision'}</h2>
+          <h2 className="h2 mt-2">{it ? 'Le formule dietro ogni decisione' : 'The formulas behind every decision'}</h2>
         </div>
-        <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {formulas.map((x) => (
-            <Link key={x.name} href={x.link} className="card group flex flex-col p-5">
-              <p className="text-sm font-semibold text-text group-hover:text-brand">{x.name}</p>
-              <p className="num mt-4 rounded-md border border-line bg-ink px-3 py-3 text-[13px] leading-relaxed text-brand">{x.f}</p>
+            <Link key={x.name} href={x.link} className="card group flex flex-col p-6">
+              <p className="text-lg font-bold tracking-[-0.02em] text-text group-hover:text-brand">{x.name}</p>
+              <p className="num mt-4 rounded-[12px] bg-night px-4 py-3 text-[13px] leading-relaxed text-[#1FD1A5]">{x.f}</p>
               <p className="num mt-2 text-[11px] leading-relaxed text-mute">{x.vars}</p>
               <p className="mt-4 text-sm text-mute">{x.note}</p>
-              <p className="mt-auto pt-4 text-xs text-mute group-hover:text-brand">{it ? 'Approfondisci →' : 'Learn more →'}</p>
+              <p className="mt-auto pt-4 text-sm font-bold text-brand">{it ? 'Approfondisci →' : 'Learn more →'}</p>
             </Link>
           ))}
         </div>
       </section>
 
-      <section id="paths" className="scroll-mt-24 border-y border-line bg-panel/40">
+      <section id="paths" className="scroll-mt-24 border-y border-line bg-panel2/60">
         <div className="wrap py-16">
           <div className="max-w-2xl">
             <p className="eyebrow">{it ? 'Percorsi di lettura' : 'Reading paths'}</p>
@@ -142,13 +198,13 @@ export default async function Home({ params }) {
           <div className="mt-10 grid gap-6 lg:grid-cols-3">
             {paths.map((p) => (
               <div key={p.key} className="card flex flex-col p-6">
-                <h3 className="font-display text-xl font-bold tracking-tight">{p[lang][0]}</h3>
+                <h3 className="font-display text-2xl font-extrabold tracking-[-0.03em]">{p[lang][0]}</h3>
                 <p className="mt-2 text-sm text-mute">{p[lang][1]}</p>
                 <ol className="mt-6 space-y-1">
                   {p.items.map((post, i) => (
                     <li key={post.slug}>
-                      <Link href={`/${lang}/blog/${post.slug}`} className="group flex gap-4 rounded-md px-2 py-2.5 hover:bg-ink/60">
-                        <span className="num pt-0.5 text-sm text-brand">{String(i + 1).padStart(2, '0')}</span>
+                      <Link href={`/${lang}/blog/${post.slug}`} className="group flex gap-4 rounded-[12px] px-3 py-3 hover:bg-panel2">
+                        <span className="num pt-0.5 text-sm font-semibold text-brand">{String(i + 1).padStart(2, '0')}</span>
                         <span className="text-sm leading-snug text-soft group-hover:text-text">{post.title}</span>
                       </Link>
                     </li>
@@ -160,10 +216,10 @@ export default async function Home({ params }) {
         </div>
       </section>
 
-      <section className="wrap py-16">
-        <div className="mb-8 flex items-end justify-between gap-4">
-          <h2 className="h2">{it ? 'Ultimi articoli' : 'Latest articles'}</h2>
-          <Link href={`/${lang}/blog`} className="text-sm text-brand hover:underline">{it ? 'Tutti gli articoli →' : 'All articles →'}</Link>
+      <section className="wrap py-24">
+        <div className="mb-10 flex flex-wrap items-end justify-between gap-4">
+          <div><p className="eyebrow">Academy</p><h2 className="h2 mt-2">{it ? 'Impara un concetto al giorno' : 'Learn one concept a day'}</h2></div>
+          <Link href={`/${lang}/blog`} className="text-sm font-bold text-brand hover:underline">{it ? 'Tutti gli articoli →' : 'All articles →'}</Link>
         </div>
         {lead && <div className="mb-6"><PostCard post={lead} lang={lang} wide /></div>}
         <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -205,7 +261,7 @@ export default async function Home({ params }) {
         </div>
       </section>
 
-      <section className="wrap"><LeadBand lang={lang} /></section>
+      <section className="wrap pb-8"><LeadBand lang={lang} /></section>
     </>
   );
 }

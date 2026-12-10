@@ -4,16 +4,18 @@ module.exports = {
   theme: {
     extend: {
       colors: {
-        ink: '#07142A', panel: '#0D2140', panel2: '#12294D', line: '#1C3558',
-        mute: '#8FA6C2', soft: '#C9D8EA', text: '#EEF3F9',
-        brand: '#1FD1A5', brand2: '#1E8BFF', up: '#2BD68F', down: '#FF6B6B',
+        ink: '#F6F8FC', panel: '#FFFFFF', panel2: '#EEF2F8', line: '#E3E8F0',
+        mute: '#5F6B82', soft: '#36425A', text: '#0B1220',
+        brand: '#1E5EFF', brand2: '#12C29A', up: '#0E9F6E', down: '#E5484D',
+        night: '#0B1220', night2: '#121B2E', nightline: '#22304A', nightmute: '#A7B3C9', teal: '#12C29A',
       },
       fontFamily: {
-        display: ['var(--font-display)', 'Montserrat', '"Segoe UI"', 'Arial', 'sans-serif'],
-        sans: ['var(--font-sans)', 'Inter', 'ui-sans-serif', 'system-ui', '"Segoe UI"', 'Roboto', 'Arial', 'sans-serif'],
+        display: ['var(--font-display)', '"Plus Jakarta Sans"', '"Segoe UI"', 'Arial', 'sans-serif'],
+        sans: ['var(--font-sans)', '"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', '"Segoe UI"', 'Roboto', 'Arial', 'sans-serif'],
         mono: ['var(--font-mono)', '"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'Menlo', 'Consolas', 'monospace'],
       },
-      maxWidth: { wrap: '72rem' },
+      maxWidth: { wrap: '80rem' },
+      boxShadow: { soft: '0 1px 2px rgba(11,18,32,0.04), 0 8px 24px rgba(11,18,32,0.05)', lift: '0 2px 4px rgba(11,18,32,0.04), 0 18px 48px rgba(11,18,32,0.08)', glow: '0 12px 40px rgba(30,94,255,0.40)' },
     },
   },
   plugins: [require('@tailwindcss/typography')],

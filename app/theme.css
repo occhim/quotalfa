@@ -1,77 +1,94 @@
-/* QuotAlfa visual identity: navy ground, blue-to-teal accent, Montserrat headings. */
+/* QuotAlfa visual identity (direzione D, fintech): pagine chiare, fasce blu notte con luci blu e verde-acqua. */
 
-body {
-  background-image:
-    radial-gradient(900px 480px at 88% -8%, rgba(30, 139, 255, 0.14), transparent 62%),
-    radial-gradient(700px 420px at -10% 4%, rgba(31, 209, 165, 0.07), transparent 60%);
-  background-repeat: no-repeat;
-  font-feature-settings: 'cv11', 'ss01';
-}
+body { font-feature-settings: 'ss01'; }
 
-/* Brand stripe across the top of every page */
-body::before {
-  content: '';
-  position: fixed;
-  inset: 0 0 auto 0;
-  height: 3px;
-  background: linear-gradient(90deg, #1e8bff, #1fd1a5);
-  z-index: 60;
-  pointer-events: none;
-}
-
-::selection { background: #1fd1a5; color: #07142a; }
-:focus-visible { outline-color: #1fd1a5; }
-
-/* Headings */
-.h1 { font-weight: 700; letter-spacing: -0.03em; }
-.h2 { font-weight: 700; letter-spacing: -0.02em; }
-.article h2, .article h3, .article h4 { font-weight: 700; letter-spacing: -0.015em; }
-
-/* Gradient emphasis available to any heading: <span class="text-grad"> */
 .text-grad {
-  background: linear-gradient(90deg, #1e8bff, #1fd1a5);
+  background: linear-gradient(90deg, #4fa0ff, #1fd1a5);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.text-grad-dark {
+  background: linear-gradient(90deg, #1e5eff, #12c29a);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
-/* Buttons */
-.btn { border-radius: 999px; box-shadow: 0 8px 24px -12px rgba(31, 209, 165, 0.55); }
-.btn:hover { background-color: #5be3bf; }
-.btn-ghost { border-radius: 999px; }
+.btn { background-image: linear-gradient(135deg, #1e5eff, #12c29a); }
 
-/* Cards: soft top highlight and a lift on hover when they are links */
-.card {
+.night {
+  position: relative;
+  overflow: hidden;
+  background-color: #0b1220;
+  color: #ffffff;
+}
+.night-grid {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+  background-size: 64px 64px;
+  -webkit-mask-image: linear-gradient(180deg, #000 30%, transparent 95%);
+  mask-image: linear-gradient(180deg, #000 30%, transparent 95%);
+}
+.glow-blue {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 50%;
+  background: radial-gradient(circle at 40% 40%, #1e5eff 0%, rgba(30, 94, 255, 0.35) 32%, rgba(11, 18, 32, 0) 66%);
+}
+.glow-teal {
+  position: absolute;
+  pointer-events: none;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(18, 194, 154, 0.5) 0%, rgba(18, 194, 154, 0) 62%);
+}
+.btn-glass {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
   border-radius: 14px;
-  background-image: linear-gradient(180deg, rgba(255, 255, 255, 0.025), transparent 40%);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  padding: 0.75rem 1.5rem;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ffffff;
+  transition: background-color 0.2s ease;
 }
-a.card { transition: border-color 0.2s ease, transform 0.2s ease; }
-a.card:hover { border-color: #2c5285; transform: translateY(-2px); }
-
-/* Eyebrows get a small brand tick */
-.eyebrow::before {
-  content: '';
-  display: inline-block;
-  width: 14px;
-  height: 2px;
-  margin-right: 8px;
-  vertical-align: middle;
-  background: linear-gradient(90deg, #1e8bff, #1fd1a5);
+.btn-glass:hover { background-color: rgba(255, 255, 255, 0.08); }
+.chip-glass {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: rgba(255, 255, 255, 0.08);
+  padding: 6px 14px 6px 6px;
+  font-size: 13px;
+  color: #d7e0f0;
 }
 
-/* Article tables and code read like data */
+a.card { transition: border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease; }
+a.card:hover { border-color: #c7d4ee; transform: translateY(-3px); box-shadow: 0 2px 4px rgba(11, 18, 32, 0.04), 0 18px 48px rgba(11, 18, 32, 0.08); }
+
+@keyframes qa-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.float-slow { animation: qa-float 6s ease-in-out infinite; }
+.float-slower { animation: qa-float 7s ease-in-out 1s infinite; }
+
 .article table { font-variant-numeric: tabular-nums; }
-.article thead th { color: #1fd1a5; }
-.article strong { color: #eef3f9; }
-
-/* Formula paragraphs (a line that is only bold text with an equals sign) */
+.article thead th { color: #1e5eff; }
 .article .formula {
   margin: 1.75em 0;
-  padding: 16px 20px;
+  padding: 18px 22px;
   overflow-x: auto;
-  border: 1px solid #1c3558;
-  border-radius: 12px;
-  background: #07142a;
+  border-radius: 16px;
+  background: #0b1220;
+  color: #ffffff;
   font-family: var(--font-mono), 'JetBrains Mono', ui-monospace, monospace;
   font-size: 0.92rem;
   line-height: 1.6;
@@ -80,23 +97,23 @@ a.card:hover { border-color: #2c5285; transform: translateY(-2px); }
   content: 'Formula';
   display: block;
   margin-bottom: 6px;
-  font-size: 10px;
-  letter-spacing: 0.18em;
-  text-transform: uppercase;
-  color: #8fa6c2;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: #a7b3c9;
 }
 .article .formula strong { color: #1fd1a5; font-weight: 500; }
-
-/* Tables scroll inside their own box on small screens */
 .article .table-wrap {
   margin: 2em 0;
   overflow-x: auto;
-  border: 1px solid #1c3558;
-  border-radius: 12px;
+  border: 1px solid #e3e8f0;
+  border-radius: 16px;
+  background: #ffffff;
   padding: 0 16px;
 }
 .article .table-wrap table { margin: 0.5em 0; min-width: 32rem; }
 
 @media (prefers-reduced-motion: reduce) {
   a.card, a.card:hover { transition: none; transform: none; }
+  .float-slow, .float-slower { animation: none; }
 }
