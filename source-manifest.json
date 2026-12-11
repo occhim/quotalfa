@@ -1,0 +1,622 @@
+{
+ "generatedAt": "2026-12-11T06:10:18.783Z",
+ "deployment": "quotalfa-gzue1x7qh-vyraluxs-projects.vercel.app",
+ "count": 123,
+ "files": [
+  {
+   "file": ".gitignore",
+   "sha": "9d94deadfee37be4ac67f61f3d60173df9ee6e0c",
+   "size": 33
+  },
+  {
+   "file": "app/[lang]/about/page.jsx",
+   "sha": "9bb2fa29c950320b1414baba74f392b8eff54a28",
+   "size": 5354
+  },
+  {
+   "file": "app/[lang]/blog/[slug]/opengraph-image.jsx",
+   "sha": "f79f8a7e340e4e78bf1ae41ef0156921dbf583e5",
+   "size": 572
+  },
+  {
+   "file": "app/[lang]/blog/[slug]/page.jsx",
+   "sha": "6a084754f6726d5f76493c98ede5591c7aeab9a3",
+   "size": 5871
+  },
+  {
+   "file": "app/[lang]/blog/page.jsx",
+   "sha": "628331c6a7e53e55fbee73dcc470f7eb31e6d8cf",
+   "size": 1390
+  },
+  {
+   "file": "app/[lang]/checklist/download/page.jsx",
+   "sha": "17c24ad4c34015317ca4f7f8c1f67ae4a604bd65",
+   "size": 3484
+  },
+  {
+   "file": "app/[lang]/checklist/page.jsx",
+   "sha": "4af6009f26ccccc32e7d15a0aa76a4aed0080522",
+   "size": 3003
+  },
+  {
+   "file": "app/[lang]/contact/page.jsx",
+   "sha": "7845b6bb80577c8ea90e0ef53965661977d454ee",
+   "size": 1662
+  },
+  {
+   "file": "app/[lang]/ea/[slug]/page.jsx",
+   "sha": "60fff2df73056863674eb22a9c5da936b02ad67e",
+   "size": 5058
+  },
+  {
+   "file": "app/[lang]/ea/page.jsx",
+   "sha": "39f49d58b57f2f2c594e8f6a75cd3402fecebb68",
+   "size": 6732
+  },
+  {
+   "file": "app/[lang]/feed.xml/route.js",
+   "sha": "49e2db3bb27821e763efa9e1ff677f53538312bc",
+   "size": 1076
+  },
+  {
+   "file": "app/[lang]/layout.jsx",
+   "sha": "74f8c6b1f847a0734c2e57e99fe2f9955228415e",
+   "size": 1589
+  },
+  {
+   "file": "app/[lang]/legal/page.jsx",
+   "sha": "890d59207940473fa7a58a808a9f394fde4287a0",
+   "size": 6811
+  },
+  {
+   "file": "app/[lang]/opengraph-image.jsx",
+   "sha": "bcddf499cb81f00624f958acb100ac5fcbe4829b",
+   "size": 428
+  },
+  {
+   "file": "app/[lang]/page.jsx",
+   "sha": "9570e711ae92f6b2ea935887b94437eac708b5e7",
+   "size": 17801
+  },
+  {
+   "file": "app/[lang]/resources/glossary/page.jsx",
+   "sha": "382c917eff08930123cea73c5f708cf6d4d52ee3",
+   "size": 2450
+  },
+  {
+   "file": "app/[lang]/resources/page.jsx",
+   "sha": "16d11d1c1d8a1526bede6d88c444a294231b559d",
+   "size": 5053
+  },
+  {
+   "file": "app/[lang]/tools/[slug]/opengraph-image.jsx",
+   "sha": "91788d9b34e38eaba4007cf6f172b80a6af4345b",
+   "size": 560
+  },
+  {
+   "file": "app/[lang]/tools/[slug]/page.jsx",
+   "sha": "3a08205da42199b67be5eda4ffcb85669914c570",
+   "size": 5332
+  },
+  {
+   "file": "app/[lang]/tools/page.jsx",
+   "sha": "f5105b2d99e58c7bee135ff2fe6543033ee0b77b",
+   "size": 3614
+  },
+  {
+   "file": "app/api/contact/route.js",
+   "sha": "6ba9530587fde2f60113a92dbc49c254a380d259",
+   "size": 2029
+  },
+  {
+   "file": "app/api/indexnow/route.js",
+   "sha": "898fb992494e2e3ed32829d6e450374df8ef3aa6",
+   "size": 1388
+  },
+  {
+   "file": "app/api/subscribe/route.js",
+   "sha": "887a9686139e6a60b579beefde58037976f0b2e6",
+   "size": 1726
+  },
+  {
+   "file": "app/globals.css",
+   "sha": "1b06cbce247eaf7aaf7eca9574ffef695caaa88e",
+   "size": 2512
+  },
+  {
+   "file": "app/icon.svg",
+   "sha": "ee810a0be9a3b2513a2ec25622cd135d59b4466c",
+   "size": 519
+  },
+  {
+   "file": "app/robots.js",
+   "sha": "acef294e04d8289bc9e507a346e087a05eee9f6f",
+   "size": 247
+  },
+  {
+   "file": "app/sitemap.js",
+   "sha": "f5d127acf96253f8a2b5a8be669846059f8fb56b",
+   "size": 1934
+  },
+  {
+   "file": "app/theme.css",
+   "sha": "445738d3869901c3428883b04175b1d086c2c228",
+   "size": 3507
+  },
+  {
+   "file": "components/Calculators.jsx",
+   "sha": "7ef3e715f138540fd86c13b02494c915bb85341e",
+   "size": 8122
+  },
+  {
+   "file": "components/ContactForm.jsx",
+   "sha": "ee72d954d9d1492dc304027f1838a896d00ee352",
+   "size": 2557
+  },
+  {
+   "file": "components/Footer.jsx",
+   "sha": "1b306061454871b3fb6adf368f3e31d29dda7d8f",
+   "size": 2644
+  },
+  {
+   "file": "components/Header.jsx",
+   "sha": "2f1c5684706ae193dd245416ef9eb79ca11bc280",
+   "size": 1483
+  },
+  {
+   "file": "components/HeroCalc.jsx",
+   "sha": "add77a958e69e29131c43486984b2482b41f003f",
+   "size": 3915
+  },
+  {
+   "file": "components/LangSwitch.jsx",
+   "sha": "b4859d57765e3836d71587a4fd2f6338162bfc1a",
+   "size": 1357
+  },
+  {
+   "file": "components/LeadBand.jsx",
+   "sha": "aced9679b32f76856a1a0ffc89aee16a5a360a56",
+   "size": 1163
+  },
+  {
+   "file": "components/Logo.jsx",
+   "sha": "319ec78ceff209d0b874de8fb46cbf9e176bd721",
+   "size": 4751
+  },
+  {
+   "file": "components/Newsletter.jsx",
+   "sha": "7a8649b141294254f6d0f624f8b3c3703f95f682",
+   "size": 2723
+  },
+  {
+   "file": "components/PostCard.jsx",
+   "sha": "2c7f0ae3acee359f8f13dc165f18cc799ed1dda6",
+   "size": 1158
+  },
+  {
+   "file": "components/PostList.jsx",
+   "sha": "15a7959965623aa3bd4055c2122193619c5478f1",
+   "size": 952
+  },
+  {
+   "file": "components/PrintButton.jsx",
+   "sha": "a878bf1a67bbdeba869dd2e35a611111225ad387",
+   "size": 156
+  },
+  {
+   "file": "content/ea/README.md",
+   "sha": "008e16260add7778aa29c4aa0474699f986df0fa",
+   "size": 878
+  },
+  {
+   "file": "content/en/50-30-20-budget-rule-how-to-adapt-it.md",
+   "sha": "daa72afb5b85acb58a4d674e35a0f70b8f994a64",
+   "size": 5057
+  },
+  {
+   "file": "content/en/accumulating-vs-distributing-etfs-which-is-better.md",
+   "sha": "5857b28556868c933b115cbaf14f03fa6a76d560",
+   "size": 5971
+  },
+  {
+   "file": "content/en/asset-allocation-by-age-stocks-bonds-split.md",
+   "sha": "c5c20176b4d3db6a7ca28abedf041c0f839320f9",
+   "size": 5680
+  },
+  {
+   "file": "content/en/atr-stop-loss-how-to-use-volatility.md",
+   "sha": "bb7a5fdc5616a5d53c60b8e8a887055d2c665ab1",
+   "size": 6208
+  },
+  {
+   "file": "content/en/candlestick-patterns-five-that-matter.md",
+   "sha": "40ed3437ad4d6539cfd365f28b9e6f328afadfaa",
+   "size": 6240
+  },
+  {
+   "file": "content/en/emergency-fund-how-much-where-to-keep-it.md",
+   "sha": "f16e01ea473d86c9b6ecbef9e06de4e3ad54bca0",
+   "size": 3815
+  },
+  {
+   "file": "content/en/etf-costs-ter-spread-fees-true-cost.md",
+   "sha": "e00fcef64000b94641d608b00e8e48906a0d3ef6",
+   "size": 6063
+  },
+  {
+   "file": "content/en/etf-savings-plan-how-it-works.md",
+   "sha": "c615be7e6b1eeaf69886dab4263426662e66e62b",
+   "size": 4212
+  },
+  {
+   "file": "content/en/expectancy-risk-reward-win-rate.md",
+   "sha": "3e9bf9f49d38b6de9fa350995ef835589fe2eff6",
+   "size": 3574
+  },
+  {
+   "file": "content/en/expert-advisor-what-it-is-what-it-can-and-cannot-do.md",
+   "sha": "35eb8bfe1c3ecceb44902e9d13845c80b2196a02",
+   "size": 5768
+  },
+  {
+   "file": "content/en/false-breakouts-how-to-filter-fake-breakouts.md",
+   "sha": "57dffb4375a612a6fbc748aa3ae14e75f8e3f1a0",
+   "size": 6001
+  },
+  {
+   "file": "content/en/fixed-term-deposit-vs-easy-access-savings.md",
+   "sha": "9a5c7b5ee02bf35cbb0b68a28041be66ce36e474",
+   "size": 5745
+  },
+  {
+   "file": "content/en/inflation-savings-purchasing-power-cash.md",
+   "sha": "f87710149423e8283c7c135e0070319d0c714f35",
+   "size": 5772
+  },
+  {
+   "file": "content/en/macro-calendar-data-that-moves-markets.md",
+   "sha": "d496f6928a2f0d95152f44159d6975114a94437b",
+   "size": 3638
+  },
+  {
+   "file": "content/en/mid-week-markets-ecb-december-meeting-preview.md",
+   "sha": "d2df6a73cc24811447b612fa705107d9c4744070",
+   "size": 5753
+  },
+  {
+   "file": "content/en/mid-week-markets-fed-december-rate-decision.md",
+   "sha": "7c8d3e29f4fa1a695dd2682dcb4ba6326ed036a0",
+   "size": 6092
+  },
+  {
+   "file": "content/en/mid-week-markets-us-labor-market-jobs-report.md",
+   "sha": "d0eb238088a6353096125a364f41a2861059882c",
+   "size": 5911
+  },
+  {
+   "file": "content/en/money-psychology-investor-biases.md",
+   "sha": "9ca65610fce59e995ce360e6011c165d1ba2c236",
+   "size": 3547
+  },
+  {
+   "file": "content/en/pin-bar-engulfing-candlestick-patterns-when-they-work.md",
+   "sha": "fd9797787ee1f0ff141647a9a33d5634450433fe",
+   "size": 5726
+  },
+  {
+   "file": "content/en/position-sizing-one-percent-rule.md",
+   "sha": "e100159572411292da7c4238bee4b01cf1813616",
+   "size": 3715
+  },
+  {
+   "file": "content/en/price-action-support-resistance-market-structure.md",
+   "sha": "b5ef918ea4c686fb1ab35a86fc33af2103091c11",
+   "size": 3778
+  },
+  {
+   "file": "content/en/pullback-trading-how-to-enter-a-trend.md",
+   "sha": "d1edcb08697cc9e931bf5f77493f85e516ff9610",
+   "size": 5816
+  },
+  {
+   "file": "content/en/stop-loss-placement-where-to-put-it.md",
+   "sha": "ad6fcbc03318db50559a54ff235811562c61840a",
+   "size": 4997
+  },
+  {
+   "file": "content/en/trading-journal-how-to-stick-to-your-stop-loss.md",
+   "sha": "f5202655a50d30f2ae6f018ed01c040aea07e7a9",
+   "size": 5763
+  },
+  {
+   "file": "content/en/trading-journal-recurring-mistake-how-to-find-it.md",
+   "sha": "f6b71693685d592bf8a7655fe214bd59be437c79",
+   "size": 5579
+  },
+  {
+   "file": "content/en/trading-journal-weekly-review-20-minutes.md",
+   "sha": "77af114ff3e6c4c6dd12aa1a4a41746d740378b7",
+   "size": 5283
+  },
+  {
+   "file": "content/en/trend-following-basic-rules.md",
+   "sha": "8597a3255d00f537b0d62abcf3863091528add0a",
+   "size": 5921
+  },
+  {
+   "file": "content/en/weekly-macro-recap-agenda-december-5-2026.md",
+   "sha": "f6ec1e12871f5f15684ffd33312a8699d186c69a",
+   "size": 5813
+  },
+  {
+   "file": "content/en/weekly-macro-recap-agenda-november-21-2026.md",
+   "sha": "faf29e6f9a855a62a0b93c4a41f0592c8e500e39",
+   "size": 5790
+  },
+  {
+   "file": "content/en/weekly-macro-recap-agenda-november-28-2026.md",
+   "sha": "85ea90cf411cba2b9d7c62beaadbd8129558cd68",
+   "size": 5955
+  },
+  {
+   "file": "content/it/asset-allocation-per-eta-azioni-obbligazioni.md",
+   "sha": "da028e4023665c0c2ba7f51a9cd4d6e74025f7fe",
+   "size": 6363
+  },
+  {
+   "file": "content/it/atr-stop-loss-volatilita-dimensionare-lo-stop.md",
+   "sha": "e82fd3b91f234caaef61faa86e080f4d39fda8c8",
+   "size": 6640
+  },
+  {
+   "file": "content/it/breakout-come-filtrare-le-false-rotture.md",
+   "sha": "34d5ce5c74ddb4a7a8549c9baeb5380dca2d9542",
+   "size": 6234
+  },
+  {
+   "file": "content/it/budget-50-30-20-come-adattarlo.md",
+   "sha": "ca6fea86d88b8120f11c6c7a6170a2809806457a",
+   "size": 5595
+  },
+  {
+   "file": "content/it/calendario-macroeconomico-dati-che-muovono-i-mercati.md",
+   "sha": "4163ef790e69de547fb112e33d46ece604851359",
+   "size": 3866
+  },
+  {
+   "file": "content/it/candele-giapponesi-cinque-pattern-che-servono-davvero.md",
+   "sha": "b686b6ac628ba294baaee5c337b61201327af1a2",
+   "size": 6719
+  },
+  {
+   "file": "content/it/conto-deposito-vincolato-o-svincolabile.md",
+   "sha": "8f06dc4beacf699c2f04c8395d9f0be9894a845d",
+   "size": 6014
+  },
+  {
+   "file": "content/it/costi-etf-ter-spread-commissioni.md",
+   "sha": "dd6ac8531db17ec16741add54dd28091a6abb902",
+   "size": 6400
+  },
+  {
+   "file": "content/it/diario-del-trader-errore-che-si-ripete-come-individuarlo.md",
+   "sha": "25f50e183993111b878c7c0a0a63cf3e3052213b",
+   "size": 6052
+  },
+  {
+   "file": "content/it/diario-del-trader-revisione-settimanale-20-minuti.md",
+   "sha": "c70749801265b33b99b63d9c2ccaab3040d6da79",
+   "size": 5830
+  },
+  {
+   "file": "content/it/diario-del-trader-rispettare-lo-stop-tecniche-pratiche.md",
+   "sha": "f0fa75d11debd15793c66220368d66d421c72428",
+   "size": 6344
+  },
+  {
+   "file": "content/it/etf-accumulazione-o-distribuzione-quale-conviene.md",
+   "sha": "3b6f0816e0f3fe09eb940b1e3471128d45b5d857",
+   "size": 6234
+  },
+  {
+   "file": "content/it/expectancy-rischio-rendimento-win-rate.md",
+   "sha": "100a4681ccb22ea3d600e1cdda602bbe50b5e5a1",
+   "size": 3821
+  },
+  {
+   "file": "content/it/expert-advisor-cos-e-cosa-puo-e-non-puo-fare.md",
+   "sha": "c0f3c7277bd0e3e9ae87d0c5526f75f1c46fc6e3",
+   "size": 6281
+  },
+  {
+   "file": "content/it/fondo-di-emergenza-quanto-serve-dove-tenerlo.md",
+   "sha": "288e97d56654c27b48090f9939c6e4fcc52e7f2e",
+   "size": 4146
+  },
+  {
+   "file": "content/it/inflazione-risparmi-potere-d-acquisto-conto.md",
+   "sha": "e7816751494012c88586f452a1f61f54705d45e5",
+   "size": 6191
+  },
+  {
+   "file": "content/it/mercati-meta-settimana-decisione-fed-dicembre.md",
+   "sha": "b0db9758b501a280f8c9e508abfafa6671e97c97",
+   "size": 6501
+  },
+  {
+   "file": "content/it/mercati-meta-settimana-mercato-del-lavoro-usa.md",
+   "sha": "66b7758a90c42c74526c075c3eaf92a7c2afa2e4",
+   "size": 6511
+  },
+  {
+   "file": "content/it/mercati-meta-settimana-riunione-bce-dicembre.md",
+   "sha": "48de65fc1c55a89328318f39ad01448a2b35411b",
+   "size": 6147
+  },
+  {
+   "file": "content/it/pac-etf-come-funziona-piano-di-accumulo.md",
+   "sha": "f9b0fbad104cd1fe88e9bcef3f53ea72966bb018",
+   "size": 4542
+  },
+  {
+   "file": "content/it/pin-bar-engulfing-quando-funzionano.md",
+   "sha": "b7e9c45f0fb718704c62130fdedb8588cc743fca",
+   "size": 6005
+  },
+  {
+   "file": "content/it/position-sizing-regola-dell-1-per-cento.md",
+   "sha": "0a83d7fad8716ed1e5570df55261c654ffc75fba",
+   "size": 4116
+  },
+  {
+   "file": "content/it/price-action-supporti-resistenze-struttura-di-mercato.md",
+   "sha": "7206c30c4f335f0923f0a75f5948845c482cba8b",
+   "size": 4181
+  },
+  {
+   "file": "content/it/psicologia-del-denaro-bias-cognitivi-investitore.md",
+   "sha": "b4c5f5e1d289cd8ec86c681caeb8e1d20a799e5b",
+   "size": 3946
+  },
+  {
+   "file": "content/it/pullback-trading-entrare-in-un-trend-senza-inseguirlo.md",
+   "sha": "520e319854ec4b43dd0181d7b70ad208fac440e9",
+   "size": 6337
+  },
+  {
+   "file": "content/it/recap-settimana-agenda-macro-21-novembre-2026.md",
+   "sha": "9465413a78b5af87bb8b7773dc6d333938f58ec9",
+   "size": 6160
+  },
+  {
+   "file": "content/it/recap-settimana-agenda-macro-28-novembre-2026.md",
+   "sha": "2a5707181fb96ef3fd6c2484ce783e603b6e1405",
+   "size": 6379
+  },
+  {
+   "file": "content/it/recap-settimana-agenda-macro-5-dicembre-2026.md",
+   "sha": "fc347ccbf0034fe5460a86e9493529374d8edde5",
+   "size": 6073
+  },
+  {
+   "file": "content/it/stop-loss-dove-metterlo-e-dove-no.md",
+   "sha": "0519428ef98a73ab54f9b01e120bf79b55f48522",
+   "size": 5538
+  },
+  {
+   "file": "content/it/trend-following-regole-di-base.md",
+   "sha": "28c6ae2792b5338e3cd2f38daa3171cdd1a0281e",
+   "size": 6331
+  },
+  {
+   "file": "jsconfig.json",
+   "sha": "e76a7a33c2908b24f35709f58ff79aaa64788039",
+   "size": 71
+  },
+  {
+   "file": "lib/checklist.js",
+   "sha": "c45607c84c9b21520e90dba256d9a720d41421f7",
+   "size": 7281
+  },
+  {
+   "file": "lib/ea.js",
+   "sha": "1f625629402473021e39462a811982d5c218ff1d",
+   "size": 2427
+  },
+  {
+   "file": "lib/glossary.js",
+   "sha": "54fd99926b7b5956986b9fcdf5b5054a41c26bd8",
+   "size": 11184
+  },
+  {
+   "file": "lib/og.jsx",
+   "sha": "10c6f90abf1034ee6415c48fd2e19f1b18dc14cd",
+   "size": 1782
+  },
+  {
+   "file": "lib/posts.js",
+   "sha": "a5d0da5d51d0e20b1ad77197837c66ee8583b1f9",
+   "size": 1904
+  },
+  {
+   "file": "lib/seo.js",
+   "sha": "0988e3039536f14b7e34157406b74fd820caffdb",
+   "size": 1133
+  },
+  {
+   "file": "lib/site.js",
+   "sha": "eb31ec9c57a8c4fd1aa83cd4db27d4d555f315d3",
+   "size": 1039
+  },
+  {
+   "file": "lib/tools.js",
+   "sha": "b23b6ea0cd28ff3d457518dc9c58bfda0bd174cd",
+   "size": 25959
+  },
+  {
+   "file": "next.config.mjs",
+   "sha": "dd72a6f879c12c8831fc935f19e3a46d69f7c44f",
+   "size": 708
+  },
+  {
+   "file": "package-lock.json",
+   "sha": "f53617b2dcdca7b3e3fe720e4cb44f4557a0f022",
+   "size": 88948
+  },
+  {
+   "file": "package.json",
+   "sha": "bdd9f79983e138a3b878b78b8fc3dd5ad22e2bf2",
+   "size": 750
+  },
+  {
+   "file": "postcss.config.js",
+   "sha": "8f9d61db4452ab16b417b32cc9dbd775ae48832e",
+   "size": 69
+  },
+  {
+   "file": "public/eea3e7ea64f122a50a24c117a49c2b96.txt",
+   "sha": "a2e64b0830f9cccc95d445d71bb94eb754271f10",
+   "size": 32
+  },
+  {
+   "file": "README.md",
+   "sha": "b7980b7069a371f2f0d0945de549c95d5d8d00ab",
+   "size": 1436
+  },
+  {
+   "file": "scripts/brand-update.mjs",
+   "sha": "768037051c9f751e3811a1558a4717612bcaa50a",
+   "size": 1384
+  },
+  {
+   "file": "scripts/gen-auto-covers.mjs",
+   "sha": "b4624f5d4fe66c8e0c27ec66c033f2239e95288c",
+   "size": 22792
+  },
+  {
+   "file": "scripts/gen-images.mjs",
+   "sha": "64d8acf3524eb259d63b0735d4d43e689e5fb60e",
+   "size": 15005
+  },
+  {
+   "file": "scripts/source-manifest.mjs",
+   "sha": "aa38a1a8d445297604a04f9ae4d7deca22c1c3e5",
+   "size": 1193
+  },
+  {
+   "file": "scripts/sync-github.mjs",
+   "sha": "1dfbe85cdf7fb4e46c8e1fd814b736ae212ad790",
+   "size": 2681
+  },
+  {
+   "file": "tailwind.config.js",
+   "sha": "51839030779fe0f126086bf9d9eba495a2a1e495",
+   "size": 1195
+  },
+  {
+   "file": "vercel.json",
+   "sha": "fed1dcb7ae3813c537feaabcbdd95d8efccac553",
+   "size": 79
+  }
+ ]
+}
