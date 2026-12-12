@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-11T06:10:18.783Z",
- "deployment": "quotalfa-gzue1x7qh-vyraluxs-projects.vercel.app",
- "count": 123,
+ "generatedAt": "2026-12-12T07:14:54.896Z",
+ "deployment": "quotalfa-qnz860rgk-vyraluxs-projects.vercel.app",
+ "count": 124,
  "files": [
   {
    "file": ".gitignore",
@@ -344,6 +344,11 @@
    "size": 5921
   },
   {
+   "file": "content/en/weekly-macro-recap-agenda-december-12-2026.md",
+   "sha": "7c9deb36f1c36f5765092c6632689d4646ce5515",
+   "size": 6079
+  },
+  {
    "file": "content/en/weekly-macro-recap-agenda-december-5-2026.md",
    "sha": "f6ec1e12871f5f15684ffd33312a8699d186c69a",
    "size": 5813
@@ -484,6 +489,11 @@
    "size": 6337
   },
   {
+   "file": "content/it/recap-settimana-agenda-macro-12-dicembre-2026.md",
+   "sha": "5bc1122b942850b455633c422e4572c4b6fd33f9",
+   "size": 6958
+  },
+  {
    "file": "content/it/recap-settimana-agenda-macro-21-novembre-2026.md",
    "sha": "9465413a78b5af87bb8b7773dc6d333938f58ec9",
    "size": 6160
@@ -559,11 +569,6 @@
    "size": 708
   },
   {
-   "file": "package-lock.json",
-   "sha": "f53617b2dcdca7b3e3fe720e4cb44f4557a0f022",
-   "size": 88948
-  },
-  {
    "file": "package.json",
    "sha": "bdd9f79983e138a3b878b78b8fc3dd5ad22e2bf2",
    "size": 750
@@ -600,8 +605,8 @@
   },
   {
    "file": "scripts/source-manifest.mjs",
-   "sha": "aa38a1a8d445297604a04f9ae4d7deca22c1c3e5",
-   "size": 1193
+   "sha": "d1dc14c9dec973a2866521f0bee9164b2827b2e1",
+   "size": 1796
   },
   {
    "file": "scripts/sync-github.mjs",
@@ -615,8 +620,8 @@
   },
   {
    "file": "vercel.json",
-   "sha": "fed1dcb7ae3813c537feaabcbdd95d8efccac553",
-   "size": 79
+   "sha": "d2eba052ecd78a8adf8e24317b6e59d6659d1a38",
+   "size": 95
   }
  ]
 }
