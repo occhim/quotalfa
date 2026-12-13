@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-12T07:14:54.896Z",
- "deployment": "quotalfa-qnz860rgk-vyraluxs-projects.vercel.app",
- "count": 124,
+ "generatedAt": "2026-12-13T04:43:29.245Z",
+ "deployment": "quotalfa-2k59960nk-vyraluxs-projects.vercel.app",
+ "count": 126,
  "files": [
   {
    "file": ".gitignore",
@@ -339,6 +339,11 @@
    "size": 5283
   },
   {
+   "file": "content/en/trading-journal-when-not-to-trade.md",
+   "sha": "4830119036482129432e46d710fe13375a8e515b",
+   "size": 5638
+  },
+  {
    "file": "content/en/trend-following-basic-rules.md",
    "sha": "8597a3255d00f537b0d62abcf3863091528add0a",
    "size": 5921
@@ -407,6 +412,11 @@
    "file": "content/it/diario-del-trader-errore-che-si-ripete-come-individuarlo.md",
    "sha": "25f50e183993111b878c7c0a0a63cf3e3052213b",
    "size": 6052
+  },
+  {
+   "file": "content/it/diario-del-trader-quando-non-operare.md",
+   "sha": "4bef1fd3caaa60f69f8b398c6008e49708438de4",
+   "size": 6206
   },
   {
    "file": "content/it/diario-del-trader-revisione-settimanale-20-minuti.md",
