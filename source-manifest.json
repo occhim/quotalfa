@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-13T04:43:29.245Z",
- "deployment": "quotalfa-2k59960nk-vyraluxs-projects.vercel.app",
- "count": 126,
+ "generatedAt": "2026-12-14T04:44:11.309Z",
+ "deployment": "quotalfa-gwd4q5ok7-vyraluxs-projects.vercel.app",
+ "count": 128,
  "files": [
   {
    "file": ".gitignore",
@@ -269,6 +269,11 @@
    "size": 5745
   },
   {
+   "file": "content/en/how-to-read-an-etf-kid-in-five-minutes.md",
+   "sha": "fb7f8db2960a9606d4d19add30bd041ae6115a7e",
+   "size": 6655
+  },
+  {
    "file": "content/en/inflation-savings-purchasing-power-cash.md",
    "sha": "f87710149423e8283c7c135e0070319d0c714f35",
    "size": 5772
@@ -397,6 +402,11 @@
    "file": "content/it/candele-giapponesi-cinque-pattern-che-servono-davvero.md",
    "sha": "b686b6ac628ba294baaee5c337b61201327af1a2",
    "size": 6719
+  },
+  {
+   "file": "content/it/come-leggere-il-kid-di-un-etf.md",
+   "sha": "29c3ef2b51af30ed2a54ac067ce41ee8ede95154",
+   "size": 7217
   },
   {
    "file": "content/it/conto-deposito-vincolato-o-svincolabile.md",
