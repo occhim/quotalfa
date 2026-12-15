@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-14T04:44:11.309Z",
- "deployment": "quotalfa-gwd4q5ok7-vyraluxs-projects.vercel.app",
- "count": 128,
+ "generatedAt": "2026-12-15T04:43:42.006Z",
+ "deployment": "quotalfa-gtkxdyr69-vyraluxs-projects.vercel.app",
+ "count": 130,
  "files": [
   {
    "file": ".gitignore",
@@ -304,6 +304,11 @@
    "size": 3547
   },
   {
+   "file": "content/en/moving-averages-trading-what-they-do-and-dont.md",
+   "sha": "58d4fe5064dea68c15839e1a6034fe926a484500",
+   "size": 5940
+  },
+  {
    "file": "content/en/pin-bar-engulfing-candlestick-patterns-when-they-work.md",
    "sha": "fd9797787ee1f0ff141647a9a33d5634450433fe",
    "size": 5726
@@ -462,6 +467,11 @@
    "file": "content/it/inflazione-risparmi-potere-d-acquisto-conto.md",
    "sha": "e7816751494012c88586f452a1f61f54705d45e5",
    "size": 6191
+  },
+  {
+   "file": "content/it/medie-mobili-a-cosa-servono-e-a-cosa-no.md",
+   "sha": "3969247f70204a15e964a3643285c696dbf69701",
+   "size": 6315
   },
   {
    "file": "content/it/mercati-meta-settimana-decisione-fed-dicembre.md",
