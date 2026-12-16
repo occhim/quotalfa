@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-15T04:43:42.006Z",
- "deployment": "quotalfa-gtkxdyr69-vyraluxs-projects.vercel.app",
- "count": 130,
+ "generatedAt": "2026-12-16T04:44:22.939Z",
+ "deployment": "quotalfa-op8qelp8h-vyraluxs-projects.vercel.app",
+ "count": 132,
  "files": [
   {
    "file": ".gitignore",
@@ -294,6 +294,11 @@
    "size": 6092
   },
   {
+   "file": "content/en/mid-week-markets-flash-pmi-december-what-to-watch.md",
+   "sha": "55244d50ef0c2481f2bc5aefcfefd0532d3328a3",
+   "size": 6079
+  },
+  {
    "file": "content/en/mid-week-markets-us-labor-market-jobs-report.md",
    "sha": "d0eb238088a6353096125a364f41a2861059882c",
    "size": 5911
@@ -482,6 +487,11 @@
    "file": "content/it/mercati-meta-settimana-mercato-del-lavoro-usa.md",
    "sha": "66b7758a90c42c74526c075c3eaf92a7c2afa2e4",
    "size": 6511
+  },
+  {
+   "file": "content/it/mercati-meta-settimana-pmi-flash-dicembre.md",
+   "sha": "8229665973f32c5769a7fd8d3ce071494ec6673a",
+   "size": 6570
   },
   {
    "file": "content/it/mercati-meta-settimana-riunione-bce-dicembre.md",
