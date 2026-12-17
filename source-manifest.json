@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-16T04:44:22.939Z",
- "deployment": "quotalfa-op8qelp8h-vyraluxs-projects.vercel.app",
- "count": 132,
+ "generatedAt": "2026-12-17T04:44:46.807Z",
+ "deployment": "quotalfa-3ucc4aww5-vyraluxs-projects.vercel.app",
+ "count": 134,
  "files": [
   {
    "file": ".gitignore",
@@ -267,6 +267,11 @@
    "file": "content/en/fixed-term-deposit-vs-easy-access-savings.md",
    "sha": "9a5c7b5ee02bf35cbb0b68a28041be66ce36e474",
    "size": 5745
+  },
+  {
+   "file": "content/en/government-bonds-yield-risk-how-to-evaluate.md",
+   "sha": "5cb91d167c104406af9ab4a2cab5bd4748f0b6a3",
+   "size": 5851
   },
   {
    "file": "content/en/how-to-read-an-etf-kid-in-five-minutes.md",
@@ -552,6 +557,11 @@
    "file": "content/it/stop-loss-dove-metterlo-e-dove-no.md",
    "sha": "0519428ef98a73ab54f9b01e120bf79b55f48522",
    "size": 5538
+  },
+  {
+   "file": "content/it/titoli-di-stato-rendimento-rischio-come-valutarli.md",
+   "sha": "8d7bff5730d0f8f36eacf7405f0797ba0f9c4dca",
+   "size": 6476
   },
   {
    "file": "content/it/trend-following-regole-di-base.md",
