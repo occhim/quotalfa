@@ -9,6 +9,7 @@ import { tools, getTool, toolHref } from '@/lib/catalog';
 import { getPosts, card } from '@/lib/posts';
 import { meta } from '@/lib/seo';
 import { site } from '@/lib/site';
+import { seoFor } from '@/lib/seo-overrides';
 
 const Calc = { PositionSize, Expectancy, Compound, Drawdown, EtfPlan, EtfCost, Savings, Inflation, SavingsGoal };
 
@@ -22,7 +23,8 @@ export async function generateMetadata({ params }) {
   const t = getTool(lang, slug);
   if (!t) return {};
   const other = lang === 'it' ? 'en' : 'it';
-  return meta({ lang, path: `/tools/${slug}`, alt: `/tools/${t.slug[other]}`, title: t[lang].title, description: t[lang].description });
+  const o = seoFor(lang, `tools/${slug}`) || {};
+  return meta({ lang, path: `/tools/${slug}`, alt: `/tools/${t.slug[other]}`, title: o.title || t[lang].title, description: o.description || t[lang].description });
 }
 
 export default async function ToolPage({ params }) {
@@ -56,6 +58,7 @@ export default async function ToolPage({ params }) {
       ],
     },
   ];
+  const embed = `<iframe src='${site.url}/embed/${lang}/${slug}' title='${c.name}' width='100%' height='${t.key === 'EtfPlan' ? 1000 : 820}' style='border:0;max-width:960px' loading='lazy'></iframe>\n<p style='font:13px sans-serif'><a href='${url}'>${c.name}</a> ${it ? 'di' : 'by'} QuotAlfa</p>`;
   const others = tools.filter((x) => x.key !== t.key && x.group === t.group);
 
   return (
@@ -72,6 +75,15 @@ export default async function ToolPage({ params }) {
       <div className='mt-12 grid gap-12 lg:grid-cols-[minmax(0,1fr)_17rem]'>
         <div className='min-w-0'>
           <div className='article' dangerouslySetInnerHTML={{ __html: html }} />
+          <section className='card mt-14 p-6'>
+            <h2 className='font-display text-xl'>{it ? 'Inserisci questo calcolatore nel tuo sito' : 'Add this calculator to your site'}</h2>
+            <p className='mt-2 text-sm text-mute'>
+              {it
+                ? 'Gratis, senza registrazione: copia il codice e incollalo nella tua pagina. Si aggiorna da solo e mostra un link a questa guida.'
+                : 'Free, no sign-up: copy the code and paste it into your page. It stays up to date and shows a link back to this guide.'}
+            </p>
+            <textarea readOnly value={embed} rows={4} aria-label={it ? 'Codice da incorporare' : 'Embed code'} className='field num mt-4 w-full resize-y text-xs' />
+          </section>
           <section className='mt-14'>
             <h2 className='h2 mb-6'>{it ? 'Domande frequenti' : 'Frequently asked questions'}</h2>
             <div className='space-y-3'>

@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-18T08:09:38.717Z",
- "deployment": "quotalfa-9gsr5jv29-vyraluxs-projects.vercel.app",
- "count": 139,
+ "generatedAt": "2026-12-18T11:55:26.969Z",
+ "deployment": "quotalfa-7a8m1bnx9-vyraluxs-projects.vercel.app",
+ "count": 142,
  "files": [
   {
    "file": ".gitignore",
@@ -20,8 +20,8 @@
   },
   {
    "file": "app/[lang]/blog/[slug]/page.jsx",
-   "sha": "6a084754f6726d5f76493c98ede5591c7aeab9a3",
-   "size": 5871
+   "sha": "e13bb71b8e71b53fac65c7c01b913821c801c814",
+   "size": 6348
   },
   {
    "file": "app/[lang]/blog/page.jsx",
@@ -75,8 +75,8 @@
   },
   {
    "file": "app/[lang]/page.jsx",
-   "sha": "e23bc11b686c69693397185bb2cd2aebddf059e0",
-   "size": 17696
+   "sha": "1826d02a01b1ac2076c12b10c5a72310603df0c7",
+   "size": 17712
   },
   {
    "file": "app/[lang]/resources/glossary/page.jsx",
@@ -95,8 +95,8 @@
   },
   {
    "file": "app/[lang]/tools/[slug]/page.jsx",
-   "sha": "2ecd36df60e8904c2569d973d5f647f49be6be0e",
-   "size": 5682
+   "sha": "518d86fe03234b0f996127ca4b6aaa5601f0333c",
+   "size": 6851
   },
   {
    "file": "app/[lang]/tools/page.jsx",
@@ -117,6 +117,16 @@
    "file": "app/api/subscribe/route.js",
    "sha": "887a9686139e6a60b579beefde58037976f0b2e6",
    "size": 1726
+  },
+  {
+   "file": "app/embed/[lang]/[slug]/page.jsx",
+   "sha": "98262676688022d908d520410382859301bb2afc",
+   "size": 1425
+  },
+  {
+   "file": "app/embed/layout.jsx",
+   "sha": "9989b9c437cb34c51857750f1504dc261b08ec83",
+   "size": 787
   },
   {
    "file": "app/globals.css",
@@ -617,6 +627,11 @@
    "file": "lib/posts.js",
    "sha": "a5d0da5d51d0e20b1ad77197837c66ee8583b1f9",
    "size": 1904
+  },
+  {
+   "file": "lib/seo-overrides.js",
+   "sha": "3fb54579311aee063530995b957496741b62a7a0",
+   "size": 5520
   },
   {
    "file": "lib/seo.js",

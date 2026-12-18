@@ -98,20 +98,20 @@ export default async function Home({ params }) {
               {it ? '9 calcolatori gratuiti, senza registrazione' : '9 free calculators, no sign-up'}
             </span>
             <h1 className='mt-7 font-display text-5xl font-extrabold leading-[1.0] tracking-[-0.045em] sm:text-6xl lg:text-[4.75rem]'>
-              {it ? <>Fai trading con i numeri, <span className='text-grad'>non con l’istinto.</span></> : <>Trade by the numbers, <span className='text-grad'>not by instinct.</span></>}
+              {it ? <>Risparmia e investi con i numeri, <span className='text-grad'>non con l’istinto.</span></> : <>Save and invest by the numbers, <span className='text-grad'>not by instinct.</span></>}
             </h1>
             <p className='mt-7 max-w-xl text-lg leading-relaxed text-nightmute sm:text-xl'>
               {it
-                ? 'Calcolatori, guide e schede di Expert Advisor per gestire il rischio come un professionista. Formule in chiaro, zero promesse.'
-                : 'Calculators, guides and Expert Advisor fact sheets to manage risk like a professional. Formulas in plain view, zero promises.'}
+                ? 'Calcolatori gratuiti e guide chiare su ETF, risparmio e rischio. Per qualsiasi paese e valuta, con le formule in chiaro e zero promesse.'
+                : 'Free calculators and clear guides on ETFs, saving and risk. For any country and currency, with formulas in plain view and zero promises.'}
             </p>
             <div className='mt-9 flex flex-wrap gap-3'>
-              <Link href={`/${lang}/tools`} className='btn !min-h-[56px] !px-7 !text-base'>{it ? 'Calcola il tuo rischio' : 'Calculate your risk'} →</Link>
+              <Link href={`/${lang}/tools`} className='btn !min-h-[56px] !px-7 !text-base'>{it ? 'Apri i calcolatori' : 'Open the calculators'} →</Link>
               <a href='#paths' className='btn-glass !min-h-[56px] !px-7 !text-base'>{it ? 'Da dove iniziare' : 'Where to start'}</a>
             </div>
             <ul className='mt-11 flex flex-wrap gap-x-10 gap-y-4 text-sm text-nightmute'>
               <li><span className='block text-2xl font-extrabold text-white'>{posts.length}</span>{it ? 'guide pubblicate' : 'guides published'}</li>
-              <li><span className='block text-2xl font-extrabold text-white'>{it ? '1 al giorno' : '1 a day'}</span>{it ? 'nuovi articoli' : 'new articles'}</li>
+              <li><span className='block text-2xl font-extrabold text-white'>{it ? '4 a settimana' : '4 a week'}</span>{it ? 'nuovi articoli' : 'new articles'}</li>
               <li><span className='block text-2xl font-extrabold text-white'>0</span>{it ? 'link di affiliazione' : 'affiliate links'}</li>
             </ul>
           </div>
@@ -219,7 +219,7 @@ export default async function Home({ params }) {
 
       <section className='wrap py-24'>
         <div className='mb-10 flex flex-wrap items-end justify-between gap-4'>
-          <div><p className='eyebrow'>Academy</p><h2 className='h2 mt-2'>{it ? 'Impara un concetto al giorno' : 'Learn one concept a day'}</h2></div>
+          <div><p className='eyebrow'>Academy</p><h2 className='h2 mt-2'>{it ? 'Le ultime guide' : 'Latest guides'}</h2></div>
           <Link href={`/${lang}/blog`} className='text-sm font-bold text-brand hover:underline'>{it ? 'Tutti gli articoli →' : 'All articles →'}</Link>
         </div>
         {lead && <div className='mb-6'><PostCard post={lead} lang={lang} wide /></div>}
