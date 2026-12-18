@@ -95,7 +95,7 @@ export default async function Home({ params }) {
           <div>
             <span className='chip-glass'>
               <span className='rounded-full bg-teal px-2.5 py-0.5 text-xs font-bold text-[#052019]'>{it ? 'Gratis' : 'Free'}</span>
-              {it ? '9 calcolatori gratuiti, senza registrazione' : '9 free calculators, no sign-up'}
+              {it ? `${tools.length} calcolatori gratuiti, senza registrazione` : `${tools.length} free calculators, no sign-up`}
             </span>
             <h1 className='mt-7 font-display text-5xl font-extrabold leading-[1.0] tracking-[-0.045em] sm:text-6xl lg:text-[4.75rem]'>
               {it ? <>Risparmia e investi con i numeri, <span className='text-grad'>non con l’istinto.</span></> : <>Save and invest by the numbers, <span className='text-grad'>not by instinct.</span></>}
@@ -246,11 +246,11 @@ export default async function Home({ params }) {
           </div>
           <div className='card flex flex-col p-7 sm:p-10'>
             <p className='eyebrow'>{it ? 'Strumenti' : 'Tools'}</p>
-            <h2 className='h2 mt-3'>{it ? 'Nove calcolatori per decidere con i numeri' : 'Nine calculators to decide by the numbers'}</h2>
+            <h2 className='h2 mt-3'>{it ? `${tools.length} calcolatori per decidere con i numeri` : `${tools.length} calculators to decide by the numbers`}</h2>
             <p className='mt-3 max-w-2xl text-sm text-soft'>
               {it
-                ? 'PAC in ETF, costi dei fondi, interessi sui depositi, inflazione e obiettivi di risparmio, più gli strumenti di rischio per il trading. Gratuiti, senza registrazione.'
-                : 'ETF savings plans, fund fees, deposit interest, inflation and savings goals, plus risk tools for trading. Free, no sign-up.'}
+                ? 'PAC in ETF, costi dei fondi, depositi, inflazione, fondo di emergenza e obiettivi di risparmio, più gli strumenti di rischio per il trading. Gratuiti, senza registrazione.'
+                : 'ETF savings plans, fund fees, deposits, inflation, emergency fund and savings goals, plus risk tools for trading. Free, no sign-up.'}
             </p>
             <ul className='mt-6 grid grid-cols-2 gap-2 border-t border-line pt-5 text-sm'>
               {tools.slice(0, 8).map((t) => (

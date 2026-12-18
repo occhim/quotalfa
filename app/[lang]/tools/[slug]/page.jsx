@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { marked } from 'marked';
 import { PositionSize, Expectancy, Compound, Drawdown } from '@/components/Calculators';
 import { EtfPlan, EtfCost, Savings, Inflation, SavingsGoal } from '@/components/SavingsCalculators';
+import { CfdMargin, RiskOfRuin, EmergencyFund } from '@/components/MoreCalculators';
 import PostCard from '@/components/PostCard';
 import LeadBand from '@/components/LeadBand';
 import { tools, getTool, toolHref } from '@/lib/catalog';
@@ -11,7 +12,7 @@ import { meta } from '@/lib/seo';
 import { site } from '@/lib/site';
 import { seoFor } from '@/lib/seo-overrides';
 
-const Calc = { PositionSize, Expectancy, Compound, Drawdown, EtfPlan, EtfCost, Savings, Inflation, SavingsGoal };
+const Calc = { PositionSize, Expectancy, Compound, Drawdown, EtfPlan, EtfCost, Savings, Inflation, SavingsGoal, CfdMargin, RiskOfRuin, EmergencyFund };
 
 export const dynamicParams = false;
 export function generateStaticParams() {

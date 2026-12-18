@@ -1,10 +1,11 @@
 import Link from 'next/link';
 import { PositionSize, Expectancy, Compound, Drawdown } from '@/components/Calculators';
 import { EtfPlan, EtfCost, Savings, Inflation, SavingsGoal } from '@/components/SavingsCalculators';
+import { CfdMargin, RiskOfRuin, EmergencyFund } from '@/components/MoreCalculators';
 import { meta } from '@/lib/seo';
-import { toolGroups, toolHref } from '@/lib/catalog';
+import { tools, toolGroups, toolHref } from '@/lib/catalog';
 
-const Calc = { PositionSize, Expectancy, Compound, Drawdown, EtfPlan, EtfCost, Savings, Inflation, SavingsGoal };
+const Calc = { PositionSize, Expectancy, Compound, Drawdown, EtfPlan, EtfCost, Savings, Inflation, SavingsGoal, CfdMargin, RiskOfRuin, EmergencyFund };
 
 export async function generateMetadata({ params }) {
   const { lang } = await params;
@@ -12,8 +13,8 @@ export async function generateMetadata({ params }) {
     lang, path: '/tools',
     title: lang === 'it' ? 'Calcolatori gratuiti per risparmio, ETF e trading' : 'Free calculators for saving, ETFs and trading',
     description: lang === 'it'
-      ? 'Nove calcolatori gratuiti: PAC in ETF, costi degli ETF, interessi sui depositi, inflazione, obiettivi di risparmio, position size e drawdown. Formule visibili.'
-      : 'Nine free calculators: ETF savings plans, ETF fees, deposit interest, inflation, savings goals, position size and drawdown. Formulas in plain view, no sign-up.',
+      ? `${tools.length} calcolatori gratuiti: PAC in ETF, costi degli ETF, depositi, inflazione, fondo di emergenza, position size, rischio di rovina e margine CFD.`
+      : `${tools.length} free calculators: ETF savings plans, ETF fees, deposits, inflation, emergency fund, position size, risk of ruin and CFD margin. No sign-up.`,
   });
 }
 
@@ -27,8 +28,8 @@ export default async function Tools({ params }) {
       <h1 className='h1 mt-4 max-w-3xl !text-4xl sm:!text-5xl'>{it ? 'Calcola prima di decidere' : 'Calculate before you decide'}</h1>
       <p className='mt-4 max-w-2xl text-soft'>
         {it
-          ? 'Nove calcolatori gratuiti per risparmiare, investire in ETF e gestire il rischio. Funzionano con qualsiasi valuta e per qualsiasi paese: le imposte le inserisci tu, con l’aliquota che ti riguarda.'
-          : 'Nine free calculators to save, invest in ETFs and manage risk. They work in any currency and for any country: you enter taxes yourself, at the rate that applies to you.'}
+          ? `${tools.length} calcolatori gratuiti per risparmiare, investire in ETF e gestire il rischio. Funzionano con qualsiasi valuta e per qualsiasi paese: le imposte le inserisci tu, con l’aliquota che ti riguarda.`
+          : `${tools.length} free calculators to save, invest in ETFs and manage risk. They work in any currency and for any country: you enter taxes yourself, at the rate that applies to you.`}
       </p>
 
       <div className='mt-10 grid gap-6 lg:grid-cols-2'>

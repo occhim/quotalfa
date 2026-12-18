@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-18T11:55:26.969Z",
- "deployment": "quotalfa-7a8m1bnx9-vyraluxs-projects.vercel.app",
- "count": 142,
+ "generatedAt": "2026-12-18T15:10:28.087Z",
+ "deployment": "quotalfa-g8syn02qm-vyraluxs-projects.vercel.app",
+ "count": 144,
  "files": [
   {
    "file": ".gitignore",
@@ -75,8 +75,8 @@
   },
   {
    "file": "app/[lang]/page.jsx",
-   "sha": "1826d02a01b1ac2076c12b10c5a72310603df0c7",
-   "size": 17712
+   "sha": "06f6f5e991f9a4b07fb6313602cead17dc3ab3ea",
+   "size": 17776
   },
   {
    "file": "app/[lang]/resources/glossary/page.jsx",
@@ -95,13 +95,13 @@
   },
   {
    "file": "app/[lang]/tools/[slug]/page.jsx",
-   "sha": "518d86fe03234b0f996127ca4b6aaa5601f0333c",
-   "size": 6851
+   "sha": "202b2bb2079e43c2e889436edad1bbdf0abc71ba",
+   "size": 6974
   },
   {
    "file": "app/[lang]/tools/page.jsx",
-   "sha": "4022f18031a1bea2dd2cf1c978aef95d37f34fcd",
-   "size": 4223
+   "sha": "8815cf3f6867673b93054077d8b45bcfe9559731",
+   "size": 4368
   },
   {
    "file": "app/api/contact/route.js",
@@ -120,8 +120,8 @@
   },
   {
    "file": "app/embed/[lang]/[slug]/page.jsx",
-   "sha": "98262676688022d908d520410382859301bb2afc",
-   "size": 1425
+   "sha": "fc5654c0a26080e12a3254548176bab1dc01fbcd",
+   "size": 1548
   },
   {
    "file": "app/embed/layout.jsx",
@@ -192,6 +192,11 @@
    "file": "components/Logo.jsx",
    "sha": "319ec78ceff209d0b874de8fb46cbf9e176bd721",
    "size": 4751
+  },
+  {
+   "file": "components/MoreCalculators.jsx",
+   "sha": "23987e2cb0ddd1c36bc82120ec69c3ee32467c5e",
+   "size": 11230
   },
   {
    "file": "components/Newsletter.jsx",
@@ -600,8 +605,8 @@
   },
   {
    "file": "lib/catalog.js",
-   "sha": "68834e59e6b343282bf38128ca252cb37df05cad",
-   "size": 1020
+   "sha": "8b98d16d7a1783dba5d45ca9fba30ed81f8b554e",
+   "size": 1124
   },
   {
    "file": "lib/checklist.js",
@@ -642,6 +647,11 @@
    "file": "lib/site.js",
    "sha": "eb31ec9c57a8c4fd1aa83cd4db27d4d555f315d3",
    "size": 1039
+  },
+  {
+   "file": "lib/tools-more.js",
+   "sha": "92430fecccc5767420fa8f6ea964d3e88c426528",
+   "size": 20996
   },
   {
    "file": "lib/tools-savings.js",
