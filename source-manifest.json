@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-18T15:10:28.087Z",
- "deployment": "quotalfa-g8syn02qm-vyraluxs-projects.vercel.app",
- "count": 144,
+ "generatedAt": "2026-12-18T15:18:49.903Z",
+ "deployment": "quotalfa-o04odcvit-vyraluxs-projects.vercel.app",
+ "count": 150,
  "files": [
   {
    "file": ".gitignore",
@@ -264,6 +264,11 @@
    "size": 6063
   },
   {
+   "file": "content/en/etf-investing-complete-guide.md",
+   "sha": "697eb73638532324849679732f20034529e9b22e",
+   "size": 7134
+  },
+  {
    "file": "content/en/etf-savings-plan-how-it-works.md",
    "sha": "c615be7e6b1eeaf69886dab4263426662e66e62b",
    "size": 4212
@@ -297,6 +302,11 @@
    "file": "content/en/how-to-read-an-etf-kid-in-five-minutes.md",
    "sha": "fb7f8db2960a9606d4d19add30bd041ae6115a7e",
    "size": 6655
+  },
+  {
+   "file": "content/en/how-to-save-money-complete-system.md",
+   "sha": "b57875eaa8459a031e33ec192fd5c44d96086dd8",
+   "size": 5776
   },
   {
    "file": "content/en/inflation-savings-purchasing-power-cash.md",
@@ -389,6 +399,11 @@
    "size": 5638
   },
   {
+   "file": "content/en/trading-risk-management-complete-guide.md",
+   "sha": "ff5759e9c2a4d21242375086a3bc1c7561a43a5a",
+   "size": 6417
+  },
+  {
    "file": "content/en/trend-following-basic-rules.md",
    "sha": "8597a3255d00f537b0d62abcf3863091528add0a",
    "size": 5921
@@ -449,6 +464,11 @@
    "size": 7217
   },
   {
+   "file": "content/it/come-risparmiare-sistema-completo.md",
+   "sha": "b5a98f05bf6aa08d345ffad098f2fdd81d4c9d3d",
+   "size": 6388
+  },
+  {
    "file": "content/it/conto-deposito-vincolato-o-svincolabile.md",
    "sha": "8f06dc4beacf699c2f04c8395d9f0be9894a845d",
    "size": 6014
@@ -499,9 +519,19 @@
    "size": 4146
   },
   {
+   "file": "content/it/gestione-del-rischio-trading-guida-completa.md",
+   "sha": "d9db3cc389de94f237fff37bd2cc569ed27182e9",
+   "size": 6991
+  },
+  {
    "file": "content/it/inflazione-risparmi-potere-d-acquisto-conto.md",
    "sha": "e7816751494012c88586f452a1f61f54705d45e5",
    "size": 6191
+  },
+  {
+   "file": "content/it/investire-in-etf-guida-completa.md",
+   "sha": "3320553bd6d77d98824a53e6d21d8e8e92555ae3",
+   "size": 7789
   },
   {
    "file": "content/it/medie-mobili-a-cosa-servono-e-a-cosa-no.md",
