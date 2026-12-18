@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-17T04:44:46.807Z",
- "deployment": "quotalfa-3ucc4aww5-vyraluxs-projects.vercel.app",
- "count": 134,
+ "generatedAt": "2026-12-18T04:43:49.147Z",
+ "deployment": "quotalfa-kn9w91e0t-vyraluxs-projects.vercel.app",
+ "count": 136,
  "files": [
   {
    "file": ".gitignore",
@@ -339,6 +339,11 @@
    "size": 5816
   },
   {
+   "file": "content/en/rsi-indicator-how-to-use-it-three-uses-one-mistake.md",
+   "sha": "fb9f82554b357c0809b60ed784ca5c464602fc98",
+   "size": 5909
+  },
+  {
    "file": "content/en/stop-loss-placement-where-to-put-it.md",
    "sha": "ad6fcbc03318db50559a54ff235811562c61840a",
    "size": 4997
@@ -552,6 +557,11 @@
    "file": "content/it/recap-settimana-agenda-macro-5-dicembre-2026.md",
    "sha": "fc347ccbf0034fe5460a86e9493529374d8edde5",
    "size": 6073
+  },
+  {
+   "file": "content/it/rsi-tre-usi-corretti-e-un-errore-comune.md",
+   "sha": "3a7807c09ac8927a7f397e7c9ffb290375bb18ba",
+   "size": 6299
   },
   {
    "file": "content/it/stop-loss-dove-metterlo-e-dove-no.md",
