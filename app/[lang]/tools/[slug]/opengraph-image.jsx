@@ -1,4 +1,4 @@
-import { tools, getTool } from '@/lib/tools';
+import { tools, getTool } from '@/lib/catalog';
 import { site } from '@/lib/site';
 import { ogImage, ogSize } from '@/lib/og';
 

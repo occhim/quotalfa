@@ -1,7 +1,7 @@
 import { getPosts } from '@/lib/posts';
 import { getEAs } from '@/lib/ea';
 import { site } from '@/lib/site';
-import { tools } from '@/lib/tools';
+import { tools } from '@/lib/catalog';
 
 export default function sitemap() {
   const statics = ['', '/blog', '/resources', '/resources/glossary', '/tools', '/ea', '/checklist', '/about', '/contact', '/legal'];
