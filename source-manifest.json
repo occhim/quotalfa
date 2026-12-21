@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-21T04:44:31.117Z",
- "deployment": "quotalfa-mwbei4sj6-vyraluxs-projects.vercel.app",
- "count": 154,
+ "generatedAt": "2026-12-21T07:41:40.934Z",
+ "deployment": "quotalfa-a0gm1b2vk-vyraluxs-projects.vercel.app",
+ "count": 156,
  "files": [
   {
    "file": ".gitignore",
@@ -20,8 +20,8 @@
   },
   {
    "file": "app/[lang]/blog/[slug]/page.jsx",
-   "sha": "e13bb71b8e71b53fac65c7c01b913821c801c814",
-   "size": 6348
+   "sha": "d9adfe72aa785f770aeef62c53661bada9efe923",
+   "size": 6648
   },
   {
    "file": "app/[lang]/blog/page.jsx",
@@ -655,8 +655,8 @@
   },
   {
    "file": "lib/catalog.js",
-   "sha": "8b98d16d7a1783dba5d45ca9fba30ed81f8b554e",
-   "size": 1124
+   "sha": "4399e17de0c1ca414a45fc9438a83fa12c2a4ca8",
+   "size": 1362
   },
   {
    "file": "lib/checklist.js",
@@ -679,9 +679,19 @@
    "size": 1782
   },
   {
+   "file": "lib/post-tools.js",
+   "sha": "e3f663faf0235489086570bfb1ebb00c75fe1f4f",
+   "size": 2416
+  },
+  {
    "file": "lib/posts.js",
    "sha": "a5d0da5d51d0e20b1ad77197837c66ee8583b1f9",
    "size": 1904
+  },
+  {
+   "file": "lib/related-extra.js",
+   "sha": "5e62e737d5f6a2c12f0cc12ec3fbcff2cf0273fa",
+   "size": 3400
   },
   {
    "file": "lib/seo-overrides.js",

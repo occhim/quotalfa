@@ -5,7 +5,8 @@ import LeadBand from '@/components/LeadBand';
 import { getPosts, getPost, renderPost, card } from '@/lib/posts';
 import { meta } from '@/lib/seo';
 import { pillars, site } from '@/lib/site';
-import { toolGroups, toolHref } from '@/lib/catalog';
+import { toolHref } from '@/lib/catalog';
+import { toolsForPost } from '@/lib/post-tools';
 import { seoFor } from '@/lib/seo-overrides';
 
 export const dynamicParams = false;
@@ -27,16 +28,20 @@ export async function generateMetadata({ params }) {
   });
 }
 
-function ToolCard({ lang, pillar }) {
+function ToolCard({ lang, post }) {
   const it = lang === 'it';
-  const [invest, trading] = toolGroups(lang);
-  const items = (pillar === 'trading' ? trading.items : invest.items).slice(0, 4);
+  const [main, ...rest] = toolsForPost(post, 4);
+  if (!main) return null;
   return (
     <aside className='card not-prose my-10 p-5 sm:p-6' aria-label={it ? 'Calcolatori' : 'Calculators'}>
       <p className='eyebrow'>{it ? 'Calcolatori gratuiti' : 'Free calculators'}</p>
       <p className='mt-1.5 font-display text-xl'>{it ? 'Metti i tuoi numeri al posto degli esempi' : 'Put your own numbers in place of the examples'}</p>
-      <div className='mt-4 grid gap-2 sm:grid-cols-2'>
-        {items.map((t) => (
+      <Link href={toolHref(lang, main)} className='mt-4 block rounded-md border border-brand bg-panel px-4 py-4 transition hover:bg-brand/10'>
+        <span className='block text-base font-bold text-brand'>{main[lang].name} →</span>
+        <span className='mt-1 block text-sm text-soft'>{main[lang].description}</span>
+      </Link>
+      <div className='mt-3 grid gap-2 sm:grid-cols-2'>
+        {rest.map((t) => (
           <Link key={t.key} href={toolHref(lang, t)} className='rounded-md border border-line px-4 py-3 text-sm font-semibold text-text transition hover:border-brand hover:text-brand'>{t[lang].name} →</Link>
         ))}
       </div>
@@ -78,7 +83,7 @@ export default async function Post({ params }) {
       <div className='wrap mt-10 grid gap-12 lg:grid-cols-[minmax(0,1fr)_17rem]'>
         <div className='min-w-0'>
           <div className='article' dangerouslySetInnerHTML={{ __html: a }} />
-          {b && <ToolCard lang={lang} pillar={post.pillar} />}
+          <ToolCard lang={lang} post={post} />
           {b && <div className='article' dangerouslySetInnerHTML={{ __html: b }} />}
           <p className='mt-10 rounded-md border border-line bg-panel p-4 text-xs leading-relaxed text-mute'>
             {it
