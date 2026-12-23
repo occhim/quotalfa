@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-21T07:41:40.934Z",
- "deployment": "quotalfa-a0gm1b2vk-vyraluxs-projects.vercel.app",
- "count": 156,
+ "generatedAt": "2026-12-23T04:44:46.312Z",
+ "deployment": "quotalfa-r211ucy3c-vyraluxs-projects.vercel.app",
+ "count": 158,
  "files": [
   {
    "file": ".gitignore",
@@ -379,6 +379,11 @@
    "size": 5909
   },
   {
+   "file": "content/en/savings-account-interest-rate-gross-net-effective.md",
+   "sha": "11b495f8d84763e1804584c5379f97da3ce89f83",
+   "size": 6648
+  },
+  {
    "file": "content/en/stop-loss-placement-where-to-put-it.md",
    "sha": "ad6fcbc03318db50559a54ff235811562c61840a",
    "size": 4997
@@ -487,6 +492,11 @@
    "file": "content/it/conto-deposito-vincolato-o-svincolabile.md",
    "sha": "8f06dc4beacf699c2f04c8395d9f0be9894a845d",
    "size": 6014
+  },
+  {
+   "file": "content/it/conto-di-risparmio-tasso-lordo-netto-effettivo.md",
+   "sha": "75a4ef314924b920f7800f14fea38a109c29c262",
+   "size": 7091
   },
   {
    "file": "content/it/costi-etf-ter-spread-commissioni.md",
