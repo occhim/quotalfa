@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-23T04:44:46.312Z",
- "deployment": "quotalfa-r211ucy3c-vyraluxs-projects.vercel.app",
- "count": 158,
+ "generatedAt": "2026-12-25T04:44:48.050Z",
+ "deployment": "quotalfa-ogxnmxoys-vyraluxs-projects.vercel.app",
+ "count": 160,
  "files": [
   {
    "file": ".gitignore",
@@ -319,6 +319,11 @@
    "size": 5772
   },
   {
+   "file": "content/en/invest-200-a-month-in-etfs-for-20-years-calculation.md",
+   "sha": "74c6b76f4ffedebf1ef408ca297070f1146586df",
+   "size": 6422
+  },
+  {
    "file": "content/en/macro-calendar-data-that-moves-markets.md",
    "sha": "d496f6928a2f0d95152f44159d6975114a94437b",
    "size": 3638
@@ -582,6 +587,11 @@
    "file": "content/it/mercati-meta-settimana-riunione-bce-dicembre.md",
    "sha": "48de65fc1c55a89328318f39ad01448a2b35411b",
    "size": 6147
+  },
+  {
+   "file": "content/it/pac-200-euro-al-mese-in-etf-per-20-anni-simulazione.md",
+   "sha": "fd01b6d16d89beb5ae06c506d89285bebdb9955a",
+   "size": 6723
   },
   {
    "file": "content/it/pac-etf-come-funziona-piano-di-accumulo.md",
