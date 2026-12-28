@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-26T04:45:16.959Z",
- "deployment": "quotalfa-erkyiv6b0-vyraluxs-projects.vercel.app",
- "count": 162,
+ "generatedAt": "2026-12-28T04:45:12.387Z",
+ "deployment": "quotalfa-83n1fx99f-vyraluxs-projects.vercel.app",
+ "count": 164,
  "files": [
   {
    "file": ".gitignore",
@@ -294,6 +294,11 @@
    "size": 5745
   },
   {
+   "file": "content/en/global-equity-etf-whats-inside-a-world-index.md",
+   "sha": "dc9f4ac0cbccc1696e59b2278d03bfaf634b1408",
+   "size": 6514
+  },
+  {
    "file": "content/en/government-bonds-yield-risk-how-to-evaluate.md",
    "sha": "5cb91d167c104406af9ab4a2cab5bd4748f0b6a3",
    "size": 5851
@@ -537,6 +542,11 @@
    "file": "content/it/etf-accumulazione-o-distribuzione-quale-conviene.md",
    "sha": "3b6f0816e0f3fe09eb940b1e3471128d45b5d857",
    "size": 6234
+  },
+  {
+   "file": "content/it/etf-azionario-globale-cosa-ce-dentro-un-indice-mondiale.md",
+   "sha": "ee404dbebcfcafd1d8cf9ab63e4abcaf23824841",
+   "size": 7005
   },
   {
    "file": "content/it/expectancy-rischio-rendimento-win-rate.md",
