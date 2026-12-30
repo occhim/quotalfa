@@ -1,7 +1,7 @@
 {
- "generatedAt": "2026-12-28T04:45:12.387Z",
- "deployment": "quotalfa-83n1fx99f-vyraluxs-projects.vercel.app",
- "count": 164,
+ "generatedAt": "2026-12-30T04:44:44.857Z",
+ "deployment": "quotalfa-mv4u7eutq-vyraluxs-projects.vercel.app",
+ "count": 166,
  "files": [
   {
    "file": ".gitignore",
@@ -252,6 +252,11 @@
    "file": "content/en/candlestick-patterns-five-that-matter.md",
    "sha": "40ed3437ad4d6539cfd365f28b9e6f328afadfaa",
    "size": 6240
+  },
+  {
+   "file": "content/en/deposit-ladder-how-cd-laddering-works.md",
+   "sha": "a3ef93b387b8843835f243bc7cf0585dc26a270f",
+   "size": 6231
   },
   {
    "file": "content/en/emergency-fund-how-much-where-to-keep-it.md",
@@ -672,6 +677,11 @@
    "file": "content/it/rsi-tre-usi-corretti-e-un-errore-comune.md",
    "sha": "3a7807c09ac8927a7f397e7c9ffb290375bb18ba",
    "size": 6299
+  },
+  {
+   "file": "content/it/scala-depositi-vincolati-come-funziona-il-laddering.md",
+   "sha": "306a6204ea9074c05ebcf7b94910bcc2231236b9",
+   "size": 6511
   },
   {
    "file": "content/it/stop-loss-dove-metterlo-e-dove-no.md",
