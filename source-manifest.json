@@ -1,7 +1,7 @@
 {
- "generatedAt": "2027-01-01T04:44:55.800Z",
- "deployment": "quotalfa-hybdp8o3x-vyraluxs-projects.vercel.app",
- "count": 168,
+ "generatedAt": "2027-01-02T04:45:41.143Z",
+ "deployment": "quotalfa-9hnbxmnw3-vyraluxs-projects.vercel.app",
+ "count": 170,
  "files": [
   {
    "file": ".gitignore",
@@ -459,6 +459,11 @@
    "size": 5813
   },
   {
+   "file": "content/en/weekly-macro-recap-agenda-january-2-2027.md",
+   "sha": "d107101c4e7d87e261b9a4a8a39e231437d1a434",
+   "size": 7238
+  },
+  {
    "file": "content/en/weekly-macro-recap-agenda-november-21-2026.md",
    "sha": "faf29e6f9a855a62a0b93c4a41f0592c8e500e39",
    "size": 5790
@@ -657,6 +662,11 @@
    "file": "content/it/recap-settimana-agenda-macro-19-dicembre-2026.md",
    "sha": "10f0100661449637c8232c7e89828b44f8a56ff4",
    "size": 7905
+  },
+  {
+   "file": "content/it/recap-settimana-agenda-macro-2-gennaio-2027.md",
+   "sha": "3a1f547f4b72477c646c5490ecba7f6b53bb3447",
+   "size": 8197
   },
   {
    "file": "content/it/recap-settimana-agenda-macro-21-novembre-2026.md",
