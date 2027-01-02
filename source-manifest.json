@@ -1,6 +1,6 @@
 {
- "generatedAt": "2027-01-02T04:45:41.143Z",
- "deployment": "quotalfa-9hnbxmnw3-vyraluxs-projects.vercel.app",
+ "generatedAt": "2027-01-02T07:29:07.051Z",
+ "deployment": "quotalfa-cgzjtndtk-vyraluxs-projects.vercel.app",
  "count": 170,
  "files": [
   {
@@ -240,13 +240,13 @@
   },
   {
    "file": "content/en/asset-allocation-by-age-stocks-bonds-split.md",
-   "sha": "c5c20176b4d3db6a7ca28abedf041c0f839320f9",
-   "size": 5680
+   "sha": "9930fc9eb4320a90ad80572b1d8798f24e474e4f",
+   "size": 7401
   },
   {
    "file": "content/en/atr-stop-loss-how-to-use-volatility.md",
-   "sha": "bb7a5fdc5616a5d53c60b8e8a887055d2c665ab1",
-   "size": 6208
+   "sha": "25ce4c38142b54e09424745ee37cb1a47b923953",
+   "size": 7630
   },
   {
    "file": "content/en/candlestick-patterns-five-that-matter.md",
@@ -265,8 +265,8 @@
   },
   {
    "file": "content/en/etf-costs-ter-spread-fees-true-cost.md",
-   "sha": "e00fcef64000b94641d608b00e8e48906a0d3ef6",
-   "size": 6063
+   "sha": "10dba676c4ec7bb9e41f7d38d1fe6d417a9215b4",
+   "size": 7855
   },
   {
    "file": "content/en/etf-investing-complete-guide.md",
@@ -280,8 +280,8 @@
   },
   {
    "file": "content/en/expectancy-risk-reward-win-rate.md",
-   "sha": "3e9bf9f49d38b6de9fa350995ef835589fe2eff6",
-   "size": 3574
+   "sha": "3f69b6978daaab04c53078090a7cad1072b79b99",
+   "size": 5130
   },
   {
    "file": "content/en/expert-advisor-what-it-is-what-it-can-and-cannot-do.md",
@@ -290,8 +290,8 @@
   },
   {
    "file": "content/en/false-breakouts-how-to-filter-fake-breakouts.md",
-   "sha": "57dffb4375a612a6fbc748aa3ae14e75f8e3f1a0",
-   "size": 6001
+   "sha": "d1fc72c351d8cf4daa0c140d05ae49ecc7173123",
+   "size": 8028
   },
   {
    "file": "content/en/fixed-term-deposit-vs-easy-access-savings.md",
@@ -375,18 +375,18 @@
   },
   {
    "file": "content/en/position-sizing-one-percent-rule.md",
-   "sha": "e100159572411292da7c4238bee4b01cf1813616",
-   "size": 3715
+   "sha": "8cd801639d9feddbc8ec29bfedf19f47fad69d23",
+   "size": 5437
   },
   {
    "file": "content/en/price-action-support-resistance-market-structure.md",
-   "sha": "b5ef918ea4c686fb1ab35a86fc33af2103091c11",
-   "size": 3778
+   "sha": "698f870f9eda7f50814e02c56f52ecec730a55e1",
+   "size": 5544
   },
   {
    "file": "content/en/pullback-trading-how-to-enter-a-trend.md",
-   "sha": "d1edcb08697cc9e931bf5f77493f85e516ff9610",
-   "size": 5816
+   "sha": "59d69a8ecc95f61280d59f6d135664a4bd3d560a",
+   "size": 6840
   },
   {
    "file": "content/en/risk-of-ruin-why-risk-per-trade-decides-everything.md",
@@ -575,8 +575,8 @@
   },
   {
    "file": "content/it/fondo-di-emergenza-quanto-serve-dove-tenerlo.md",
-   "sha": "288e97d56654c27b48090f9939c6e4fcc52e7f2e",
-   "size": 4146
+   "sha": "c293712bed88c9efb1048e985b2703af9bf0bf30",
+   "size": 5905
   },
   {
    "file": "content/it/gestione-del-rischio-trading-guida-completa.md",
@@ -635,8 +635,8 @@
   },
   {
    "file": "content/it/position-sizing-regola-dell-1-per-cento.md",
-   "sha": "0a83d7fad8716ed1e5570df55261c654ffc75fba",
-   "size": 4116
+   "sha": "8728ac3a00273971c1b55304371a7082df6e952c",
+   "size": 6013
   },
   {
    "file": "content/it/price-action-supporti-resistenze-struttura-di-mercato.md",

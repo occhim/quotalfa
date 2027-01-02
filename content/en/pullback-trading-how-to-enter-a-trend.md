@@ -4,9 +4,12 @@ order: 20
 title: "Pullback Trading: How to Enter a Trend Without Chasing It"
 description: "How to trade pullbacks in a trend: define the trend, spot a healthy retracement, time the entry and size the stop so the risk/reward still works."
 date: "2026-12-01"
+updated: '2027-01-02'
 pillar: trading
 coverAlt: "Abstract rising line that dips briefly before continuing upward"
 ---
+
+Pullback trading means entering a trend after a temporary dip instead of at the latest high, with a stop placed where the trend structure would break. The goal is a shorter stop and a better reward/risk on the same move.
 
 Most traders spot a trend only after it has already moved a long way. The instinct is to buy the latest high, and that is usually the worst place to enter: the stop has to sit far away, the reward left to the next target is small, and the first normal dip feels like a disaster.
 
@@ -72,8 +75,18 @@ The formula behind the size column is **Position size = Amount at risk ÷ Stop d
 
 If you trade CFDs, forex or any leveraged product, remember that most retail accounts lose money. Leverage magnifies both outcomes, and a good entry does not change that.
 
+## Frequently asked questions
+
+**Which Fibonacci level works best for pullbacks?** None works reliably on its own. Treat 38.2%, 50% and 61.8% as zones to watch and wait for a trigger, such as a break of the pullback's minor high, before entering.
+
+**What if the trend never pulls back?** Then you miss the trade. Chasing the high instead usually means a wide stop and a poor reward/risk, as the table above shows.
+
+**Should I use the same risk per trade for pullbacks?** Yes. Keep the percentage fixed and let the stop distance decide the size, so a tighter pullback stop gives a larger position for the same euro risk.
+
 ## The bottom line
 
 Pullback trading is not about predicting the bottom of a dip. It is about waiting for a retracement that keeps the trend structure intact, entering on a trigger, and placing the stop where the idea is clearly wrong. The payoff is a shorter stop and a better reward/risk on the same trend. No entry method guarantees results, so test the rules on historical charts before using real money.
 
-**Before your next trade, calculate the exact size for your stop distance with our [position size calculator](/en/tools#position-size).**
+For how pullback entries fit into a complete risk plan, read the [trading risk management guide](/en/blog/trading-risk-management-complete-guide).
+
+**Before your next trade, calculate the exact size for your stop distance with our [position size calculator](/en/tools/position-size-calculator).**

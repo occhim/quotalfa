@@ -4,10 +4,13 @@ order: 1
 title: "Position sizing: la regola dell’1% che tiene in vita il tuo conto"
 description: "Come calcolare la dimensione di ogni posizione partendo dal rischio: formula, esempio numerico e l’effetto di dieci stop consecutivi sul capitale."
 date: "2026-11-12"
+updated: '2027-01-02'
 pillar: trading
 cover: /images/cover-position-sizing.svg
 coverAlt: "Griglia di cento quadrati con uno solo evidenziato: l’1% del capitale a rischio"
 ---
+
+Il position sizing è la scelta di quante unità negoziare perché, se scatta lo stop, tu perda una quota fissa del conto, per esempio l’1%. È la decisione che controlla quanto può farti male una serie di perdite.
 
 Dieci operazioni perse di fila capitano a qualunque sistema, anche a quelli che guadagnano. La differenza tra chi sopravvive e chi azzera il conto non sta nell’ingresso: sta nella quantità comprata. Se oggi apri posizioni «a occhio», stai lasciando al caso la variabile che decide quanto durerai sul mercato. Si sistema in cinque minuti, prima del prossimo ordine.
 
@@ -70,8 +73,28 @@ Cinque posizioni all’1% su titoli dello stesso settore non sono cinque rischi 
 
 Commissioni, spread e aperture in gap possono rendere la perdita reale superiore a quella calcolata. Su strumenti che chiudono la notte o il weekend, riduci la dimensione.
 
+## Esempio: quando la perdita reale si allontana dal piano
+
+Riprendi le 50 azioni dell’esempio, ingresso 50 €, stop 48 €, rischio previsto 100 €.
+
+- **Spread:** uno spread di 0,05 € su 50 azioni aggiunge circa 2,50 €, quindi la perdita allo stop è di circa 102,50 €.
+- **Gap:** se il titolo apre a 46,50 €, sotto lo stop, l’ordine viene eseguito lì. La perdita diventa 50 × 3,50 € = 175 €, cioè l’1,75% del conto invece dell’1%.
+- **Tetto al rischio aperto:** con un limite del 3% su 10.000 € puoi tenere al massimo tre rischi da 100 € contemporaneamente. Il quarto trade aspetta che uno si chiuda o che il suo stop arrivi a pareggio.
+
+La regola funziona comunque: serve solo un margine per costi e gap e un limite a quanti rischi porti insieme.
+
+## Domande frequenti
+
+**Chi inizia deve rischiare l’1% o meno?** L’1% è un tetto comune, non un obiettivo. Mentre impari, o finché le statistiche si basano su pochi trade, lo 0,5% o meno è una scelta ragionevole.
+
+**La regola cambia con la leva?** La formula è la stessa, ma la leva permette di aprire posizioni molto più grandi del capitale, quindi un errore nella dimensione costa di più. Con CFD, forex e altri prodotti a leva la maggior parte dei conti retail perde denaro.
+
+**Devo ricalcolare la dimensione a ogni trade?** Sì. Capitale e distanza dello stop cambiano da un’operazione all’altra, quindi deve cambiare anche il numero di unità.
+
 ## In sintesi
 
 Il position sizing trasforma il trading da serie di scommesse a processo ripetibile: decidi il rischio, trovi lo stop, la quantità esce da una divisione. Non ti farà vincere di più, ma ti garantisce di essere ancora operativo quando il tuo sistema tornerà a funzionare.
 
-**Fallo adesso:** apri il [calcolatore di posizione](/it/tools#position-size), inserisci i dati della tua prossima operazione e confronta il risultato con la quantità che avresti comprato d’istinto. Poi scarica la [Checklist Pre-Trade](/it/checklist) e rendilo un’abitudine.
+Per collegare la dimensione della posizione a stop, expectancy e drawdown, leggi la [guida completa alla gestione del rischio nel trading](/it/blog/gestione-del-rischio-trading-guida-completa).
+
+**Fallo adesso:** apri il [calcolatore di position size](/it/tools/calcolatore-position-size), inserisci i dati della tua prossima operazione e confronta il risultato con la quantità che avresti comprato d’istinto. Poi scarica la [Checklist Pre-Trade](/it/checklist) e rendilo un’abitudine.

@@ -4,9 +4,12 @@ order: 23
 title: "False Breakouts: How to Filter Fake Breakouts Before They Cost You"
 description: "Why most breakouts fail and how to filter them: close confirmation, volatility buffers, retests, volume and context, with the risk maths behind each filter."
 date: "2026-12-04"
+updated: '2027-01-02'
 pillar: trading
 coverAlt: "Abstract line pushing through a horizontal band and snapping back below it"
 ---
+
+A false breakout is a move beyond a clear level that fails to hold and closes back inside the old range. It is the most common way breakout traders lose money, and it cannot be avoided entirely, only filtered and sized.
 
 Breakouts are the most intuitive trade setup there is. Price sits under a level for days, finally pushes through, and everyone who was watching jumps in. The problem is that the same crowd makes the level fragile: stops cluster just beyond it, orders pile up on the break, and once that burst of liquidity is used up, price often falls straight back into the range. The breakout buyers become trapped sellers, and their exits push the move further against them.
 
@@ -65,10 +68,34 @@ A filter that raises your win rate but shrinks your reward can leave you worse o
 
 These figures are illustrative inputs, not measured results: plug in the numbers from your own journal or backtest. The lesson is structural. A filter is only worth keeping if the trades it removes were, on average, worse than the ones it keeps, and only your own data can show that. Remember too that a backtest or demo test does not guarantee future results.
 
+### Worked example: how each filter changes your size
+
+Here is a worked example you can recompute. Account: €10,000. Risk per trade: 1%, so €100. Level at 100.00, ATR 0.80, and the stop in every case just below the range at 99.40.
+
+**Position size = Amount at risk ÷ (Entry − Stop)**
+
+| Entry method | Entry | Stop distance | Units (€100 ÷ distance) |
+|---|---|---|---|
+| Raw break | 100.05 | 0.65 | 153 |
+| Close + 0.25 ATR buffer | 100.20 | 0.80 | 125 |
+| Retest, stop under retest low at 99.70 | 100.10 | 0.40 | 250 |
+
+The buffer entry costs you 28 units for the same euro risk; the retest entry doubles the size because the stop is tighter. Sizes are rounded down, so the real risk is slightly under €100. This is why the filter and the size must be decided together.
+
 Because filters change your stop distance, recalculate position size every time. With a fixed percentage risk, a wider stop must mean a smaller position, otherwise the filter quietly increases your risk per trade. If you trade CFDs, forex or any leveraged product, keep in mind that most retail accounts lose money.
+
+## Frequently asked questions
+
+**Is a retest entry always better than buying the break?** No. It gives a tighter stop, but strong breakouts often never come back, so you trade fewer of the best moves. Only your own records can show which approach has the higher expectancy for your market.
+
+**What ATR multiple should I use for the buffer?** There is no standard value. Small fractions such as 0.1 to 0.5 ATR are common starting points; test the value on historical data and keep it fixed once chosen.
+
+**Do false breakouts happen more on lower timeframes?** Shorter timeframes carry more noise relative to the move, and costs weigh more on small stops, so filters matter more there. The same logic applies on every timeframe.
 
 ## The bottom line
 
 False breakouts are part of the cost of trading breakouts, not a sign that the method is broken. Write down which filters you use, apply them every time, size each trade from the actual stop distance, and judge the result by expectancy over a large sample rather than by the last few trades.
 
-**Test your own breakout numbers with the [expectancy calculator](/en/tools#expectancy) before you risk real money.**
+For the full framework behind stops, sizing and expectancy, see the [trading risk management guide](/en/blog/trading-risk-management-complete-guide).
+
+**Test your own breakout numbers with the [trading expectancy calculator](/en/tools/trading-expectancy-calculator), then size the trade with the [position size calculator](/en/tools/position-size-calculator) before you risk real money.**

@@ -4,11 +4,14 @@ order: 26
 title: "Asset Allocation by Age: How to Split Stocks and Bonds"
 description: "How to split stocks and bonds as you age: the age-based rules of thumb, their limits, and a simple drawdown test to size your equity share."
 date: "2026-12-07"
+updated: '2027-01-02'
 pillar: fp
 coverAlt: "Abstract layered bands in two tones shifting in proportion from left to right"
 ---
 
-Asset allocation, the split between growth assets such as stocks and stabilising assets such as bonds and cash, explains more of a long-term portfolio's behaviour than any single fund choice. It decides how deep your losses can get in a bad year and how much growth you can expect over decades. Age matters because it sets how much time you have to recover from a fall and how soon you will need the money. December is a natural moment to review it: markets have moved over the year, so your actual mix has probably drifted from the one you chose.
+Asset allocation by age means choosing your mix of stocks and bonds from your time horizon and the losses you can tolerate, using age only as a first draft. This guide covers the rules of thumb, a simple stress test and a rebalancing rule.
+
+Asset allocation, the split between growth assets such as stocks and stabilising assets such as bonds and cash, explains more of a long-term portfolio's behaviour than any single fund choice. It decides how deep your losses can get in a bad year and how much growth you can expect over decades. Age matters because it sets how much time you have to recover from a fall and how soon you will need the money. The start of a new year is a natural moment to review it: markets have moved over the past twelve months, so your actual mix has probably drifted from the one you chose.
 
 ## Why age is the starting point, not the answer
 
@@ -73,12 +76,33 @@ Apply the loss formula above. Adjust the stock weight until the worst-case loss 
 
 Choose a fixed review date (for example once a year) or a tolerance band (for example rebalance when any asset class drifts more than 5 percentage points from target). Rebalancing is what keeps your risk where you set it. If you invest monthly, you can often rebalance by directing new contributions to the underweight asset, as described in our guide to the [ETF savings plan](/en/blog/etf-savings-plan-how-it-works).
 
+### Worked example: checking drift
+
+Take a €50,000 portfolio at 60/40: €30,000 in stocks, €20,000 in bonds. Use a 5-point tolerance band.
+
+**Stock weight = stock value ÷ total value**
+
+- Stocks +20%, bonds +2%: €36,000 and €20,400, total €56,400. Stock weight 63.8%, a 3.8-point drift: inside the band, no action.
+- Stocks +30%, bonds +2%: €39,000 and €20,400, total €59,400. Stock weight 65.7%: outside the band. Back to 60% means €35,640 in stocks, so you move about €3,360 into bonds, or direct new savings to bonds until the mix is back on target.
+
+The returns are hypothetical inputs chosen to show the mechanics, not forecasts.
+
 ## Things that depend on where you live
 
 Tax treatment of bonds, funds and retirement accounts, state pension levels and the availability of guaranteed income all vary by country, and they change how much risk your portfolio needs to carry. A generous public pension, for instance, works somewhat like a large bond holding. Check the rules that apply to you locally, or with an independent adviser, before fixing your numbers.
+
+## Frequently asked questions
+
+**Is 100 minus age still a useful rule?** As a first draft, yes. It ignores income stability, pensions and your tolerance for losses, so adjust it with the stress test above.
+
+**How often should I rebalance?** Once a year or when an asset class drifts beyond a set band, such as 5 percentage points, are both common. The key is to pick a rule and follow it.
+
+**Do bonds always protect a portfolio?** No. When interest rates rise sharply, bonds can fall at the same time as stocks, so a stress test that keeps bonds flat is a lower bound, not a guarantee.
 
 ## The bottom line
 
 Age is a reasonable place to start, but your allocation should come from your time horizon, your income security and, above all, the largest loss you can tolerate without selling. Use an age rule as a draft, stress-test it, and set a rebalancing rule you will actually follow. This is educational content, not personal investment advice.
 
-**Stress-test your mix with the [drawdown calculator](/en/tools#drawdown) and see how deep a loss you would need to recover from.**
+For how allocation fits with fund choice, costs and regular investing, read the [complete guide to ETF investing](/en/blog/etf-investing-complete-guide).
+
+**Stress-test your mix with the [drawdown recovery calculator](/en/tools/drawdown-recovery-calculator) and see how deep a loss you would need to recover from.**

@@ -4,9 +4,12 @@ order: 13
 title: "ATR Stop Loss: How to Use Volatility to Size Your Stop"
 description: "How the Average True Range works, how to set an ATR stop loss with a multiplier, and how to turn that stop into a position size with a fixed risk."
 date: "2026-11-24"
+updated: '2027-01-02'
 pillar: trading
 coverAlt: "Abstract price line inside a widening and narrowing band of soft color"
 ---
+
+An ATR stop loss places the stop a multiple of the Average True Range away from entry, so its distance follows current volatility. Combined with a fixed risk percentage, it also sets the position size.
 
 A stop that fits a quiet market is a trap in a noisy one. Place it 50 cents below entry when the asset normally swings a dollar a day, and ordinary noise will take you out before your idea has a chance to work. Place it too far away in a calm market and you give back far more than the setup justifies. The Average True Range (ATR) solves this by measuring how much the market is actually moving right now, so your stop adapts to conditions instead of to a round number.
 
@@ -72,16 +75,28 @@ Now volatility doubles and ATR rises to 2.40. The stop distance becomes 1.5 × 2
 
 ATR also works for exits. A common approach is to trail the stop at the highest high since entry minus k × ATR for a long position (the reverse for a short). The stop only moves in your favor and widens or tightens with volatility. It will not catch the top of a move, but it gives a trend room to breathe without a fixed, arbitrary distance.
 
+For example, if the highest high since entry is 56.00, ATR is 1.30 and k = 2, the trailing stop sits at 56.00 − 2 × 1.30 = **53.40**. If price makes a new high at 57.00 with the same ATR, the stop rises to 54.40; if price falls, the stop stays where it is.
+
 ## Limits to keep in mind
 
-- **ATR is in price units.** An ATR of 1.20 means nothing without knowing the price; compare assets with ATR as a percentage of price.
+- **ATR is in price units.** An ATR of 1.20 means nothing without knowing the price; compare assets with ATR as a percentage of price. An ATR of 1.20 on a price of 50 is 2.4%; an ATR of 3.00 on a price of 200 is only 1.5%, so the second asset is calmer even though its ATR is larger.
 - **It looks backward.** ATR reflects past bars. A scheduled data release or an earnings report can produce a move far larger than recent ATR suggests.
 - **Gaps skip stops.** A stop order does not guarantee the fill price. In a gap, the exit can be well beyond your level, so real losses can exceed the planned risk.
 - **Costs count.** Spreads and commissions effectively shrink your stop distance; include them when sizing.
 - **Leverage magnifies everything.** If you trade CFDs or forex with leverage, remember that most retail accounts lose money on these products. A volatility-based stop manages risk; it does not remove it.
 
+## Frequently asked questions
+
+**Is ATR(14) the best setting?** It is the conventional default, not a proven optimum. Shorter periods react faster; longer ones are steadier. Choose one, test it, and keep it the same in live trading.
+
+**Should the ATR come from my trading timeframe?** Usually yes: a stop on a 1-hour chart should use 1-hour ATR. Checking the daily ATR as well helps you judge whether the target is realistic.
+
+**Does an ATR stop guarantee the loss?** No. Gaps and fast markets can fill a stop order well beyond its level. Backtests and demo results do not guarantee future results either.
+
 ## The bottom line
 
 ATR turns a vague question, how much room should I give this trade, into a number you can calculate and test. Use true range to measure volatility, a multiplier to set the stop, structure to refine it, and a fixed risk percentage to size the position so every trade costs roughly the same when it fails.
 
-**Plug your entry, ATR-based stop and risk percentage into the [position size calculator](/en/tools#position-size) before your next trade.**
+For the complete framework, including expectancy, drawdown and risk of ruin, read the [trading risk management guide](/en/blog/trading-risk-management-complete-guide).
+
+**Plug your entry, ATR-based stop and risk percentage into the [position size calculator](/en/tools/position-size-calculator) before your next trade.**

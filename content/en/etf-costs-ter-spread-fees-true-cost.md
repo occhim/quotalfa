@@ -4,9 +4,12 @@ order: 19
 title: "The True Cost of Your ETF or Fund: TER, Spreads and Trading Fees Explained"
 description: "TER is only part of what a fund costs you. Learn how expense ratios, bid-ask spreads and trading fees add up, with formulas you can run on your own numbers."
 date: "2026-11-30"
+updated: '2027-01-02'
 pillar: fp
 coverAlt: "Abstract layered bars shrinking from left to right over a dark gradient, suggesting costs eroding growth"
 ---
+
+The true cost of an ETF or fund is the sum of its expense ratio, the spread you pay when you trade it, platform commissions and any custody or currency fees. Only the first appears in the headline figure.
 
 Most investors compare funds by past returns and ignore what they pay to own them. That is backwards. Returns are uncertain; costs are almost guaranteed. A fee you pay every year compounds against you exactly the way returns compound for you, and over a 20 or 30 year horizon the difference between a cheap fund and an expensive one can be worth a sizeable share of your final balance.
 
@@ -79,14 +82,41 @@ To compare two options fairly, estimate everything as a yearly percentage of you
 4. **Account and custody fees**: yearly total ÷ balance.
 5. **Currency conversion**: conversion rate markup × amount converted ÷ balance.
 
+### Worked example: cheaper TER, higher total cost
+
+Assume a €20,000 balance, twelve monthly purchases of €200 and a 0.10% spread (so a 0.05% half-spread). The figures are illustrative, not quotes from any provider.
+
+| | Option A | Option B |
+|---|---|---|
+| TER | 0.20% → €40 | 0.30% → €60 |
+| Commissions | €2 × 12 = €24 | none → €0 |
+| Half-spread on €2,400 bought | €1.20 | €1.20 |
+| Custody fee | €20 | none → €0 |
+| Currency conversion, 0.25% on €2,400 | €6 | none → €0 |
+| **Total** | **€91.20 = 0.46%** | **€61.20 = 0.31%** |
+
+**All-in cost % = total yearly costs ÷ balance × 100**
+
+Option A has the lower TER but costs about half as much again in total. Run the same check on your own numbers, and repeat it as your balance grows, because fixed fees weigh less on a larger portfolio.
+
 Add them up. Two funds with the same TER can end up with very different all-in costs depending on where and how you buy them.
 
 ## Taxes: a separate but real cost
 
 Taxes on dividends, capital gains or fund holdings are not part of the fund's fees, but they reduce your net return just the same. How a fund is taxed depends on where you live, where the fund is domiciled and whether it distributes or reinvests income, which is one reason the [accumulating vs distributing](/en/blog/accumulating-vs-distributing-etfs-which-is-better) choice matters. The rules differ from country to country, so check your local tax treatment before choosing a share class.
 
+## Frequently asked questions
+
+**Is tracking difference better than TER?** It is usually more informative, because it shows what the fund actually delivered against its index after all internal costs. Compare it over several full years, not one.
+
+**Does a lower TER always mean a cheaper fund?** No. As the example shows, commissions, custody and currency fees can outweigh a difference of a few basis points, especially for small regular purchases.
+
+**How can I reduce spread costs?** Trade liquid funds, use limit orders, avoid the first and last minutes of the session and trade less often.
+
 ## The bottom line
 
 Costs are the one part of investing you control with certainty. Look past the headline TER: check tracking difference, the typical spread, how your platform charges for each order and any currency or custody fees. Then express everything as one annual percentage so you compare like with like.
 
-**See how much a single percentage point changes your final balance: run your own numbers in the [compound growth calculator](/en/tools#compound).**
+For how costs fit into choosing and holding funds, read the [complete guide to ETF investing](/en/blog/etf-investing-complete-guide).
+
+**See how much your all-in cost changes your final balance: run your own numbers in the [ETF fee calculator](/en/tools/etf-fee-calculator).**

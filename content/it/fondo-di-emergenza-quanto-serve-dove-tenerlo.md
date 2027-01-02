@@ -4,10 +4,13 @@ order: 2
 title: "Fondo di emergenza: quanto ti serve davvero e dove tenerlo"
 description: "Quanti mesi di spese accantonare, come calcolare la cifra giusta per la tua situazione e dove parcheggiare la liquidità senza rischiarla."
 date: "2026-11-12"
+updated: '2027-01-02'
 pillar: fp
 cover: /images/cover-emergency-fund.svg
 coverAlt: "Dodici colonne che rappresentano i mesi di spese, sei delle quali piene"
 ---
+
+Il fondo di emergenza è una riserva di liquidità pari ad alcuni mesi di spese essenziali, tenuta al sicuro e disponibile in pochi giorni. Qui vedi come calcolare la cifra, dove tenerla e quanto tempo serve per costruirla.
 
 Una caldaia da sostituire, l’auto ferma dal meccanico, due mesi senza stipendio. Nessuno di questi eventi è raro, e ognuno può costringerti a vendere investimenti nel momento peggiore o a finanziarti con un prestito al consumo. Se oggi non sai dire con precisione per quanti mesi potresti vivere senza entrate, questa è la prima cosa da sistemare. Prima degli ETF, prima del trading, prima di tutto.
 
@@ -46,7 +49,7 @@ I requisiti sono tre, in quest’ordine: sicurezza, disponibilità, rendimento.
 - **Conto corrente remunerato o conto di risparmio:** disponibilità immediata.
 - **Una parte sul conto principale:** l’equivalente di un mese, per le urgenze di giornata.
 
-Verifica che la banca aderisca a un sistema di garanzia dei depositi: nell’Unione Europea i depositi sono protetti fino a 100.000 € per depositante e per banca; fuori dall’UE limiti e regole cambiano da paese a paese. Controlla anche come vengono tassati gli interessi e se esistono imposte sul conto dove vivi: incidono sul rendimento netto, non sulla sicurezza.
+Verifica che la banca aderisca a un sistema di garanzia dei depositi: nell’Unione Europea i depositi sono protetti fino a 100.000 € per depositante e per banca (fonte: Commissione europea, pagina sui sistemi di garanzia dei depositi, verificata a gennaio 2027; la riforma adottata nel 2026 non ha modificato la soglia); fuori dall’UE limiti e regole cambiano da paese a paese. Controlla anche come vengono tassati gli interessi e se esistono imposte sul conto dove vivi: incidono sul rendimento netto, non sulla sicurezza.
 
 ### Dove non tenerlo
 
@@ -58,12 +61,28 @@ Azioni, ETF azionari, criptovalute, obbligazioni a lunga scadenza. Possono perde
 
 Imposta un bonifico ricorrente il giorno dopo l’accredito dello stipendio, verso un conto separato da quello delle spese. Ciò che non vedi non lo spendi.
 
+### Quanto tempo ci vuole: un esempio
+
+**Mesi necessari = Obiettivo ÷ Risparmio mensile**
+
+Con un obiettivo di 10.800 € e un bonifico automatico di 300 € al mese servono 36 mesi, cioè tre anni. La prima tappa, un mese di spese (1.800 €), arriva dopo 6 mesi. Gli eventuali interessi accorciano un po’ i tempi, ma non cambiano l’ordine di grandezza: conta la costanza del versamento. Se 36 mesi ti sembrano troppi, prova a combinare il bonifico fisso con una quota di entrate straordinarie come rimborsi o premi.
+
 ### Ricostituiscilo dopo l’uso
 
 Se lo utilizzi, il primo obiettivo finanziario dei mesi successivi è riportarlo al livello di partenza. Gli investimenti aspettano.
+
+## Domande frequenti
+
+**Il fondo di emergenza va investito?** No. Il suo compito è essere disponibile e intero quando serve; il rendimento viene dopo la sicurezza e la liquidità.
+
+**Devo contare anche le spese non essenziali?** No. Il calcolo si fa sulle spese che non puoi eliminare in un’emergenza: casa, bollette, cibo, trasporti, rate e assicurazioni.
+
+**Cosa faccio se ho debiti ad alto interesse?** Molti scelgono di costruire prima una piccola riserva, per esempio un mese di spese, poi di ridurre i debiti più cari e infine di completare il fondo.
 
 ## In sintesi
 
 Il fondo di emergenza non fa guadagnare: evita di perdere. Calcola le spese essenziali, moltiplica per i mesi del tuo profilo, tieni la somma liquida e protetta. Solo dopo ha senso parlare di rendimento.
 
-**Passo successivo:** quando il fondo è completo, leggi [come funziona un PAC in ETF](/it/blog/pac-etf-come-funziona-piano-di-accumulo) e simula il tuo piano con il [calcolatore dell’interesse composto](/it/tools#compound).
+Per inserire il fondo in un metodo completo di gestione del denaro, leggi [come risparmiare: il sistema completo](/it/blog/come-risparmiare-sistema-completo).
+
+**Passo successivo:** calcola la cifra giusta per te con il [calcolatore del fondo di emergenza](/it/tools/calcolatore-fondo-di-emergenza). Quando il fondo è completo, leggi [come funziona un PAC in ETF](/it/blog/pac-etf-come-funziona-piano-di-accumulo) e simula il tuo piano con il [calcolatore PAC](/it/tools/calcolatore-pac-etf).

@@ -4,10 +4,13 @@ order: 1
 title: "Position Sizing: The 1% Rule That Keeps Your Account Alive"
 description: "How to size every position from risk: the formula, a worked example and what ten straight losses do to your capital."
 date: "2026-11-12"
+updated: '2027-01-02'
 pillar: trading
 cover: /images/cover-position-sizing.svg
 coverAlt: "A grid of one hundred squares with a single one highlighted: 1% of capital at risk"
 ---
+
+Position sizing means choosing how many units to trade so that, if the stop is hit, you lose a fixed share of your account, for example 1%. It is the one decision that controls how much a losing streak can hurt.
 
 Ten losing trades in a row happen to every system, including the profitable ones. What separates traders who survive from those who blow up is not the entry: it is the quantity bought. If you size positions by feel today, you are leaving to chance the one variable that decides how long you last. It takes five minutes to fix, before your next order.
 
@@ -70,8 +73,28 @@ Five 1% positions in the same sector are not five independent risks: they are on
 
 Commissions, spreads and gap openings can make the real loss larger than the calculated one. On instruments that close overnight or over the weekend, size down.
 
+## Worked example: when the real loss differs from the plan
+
+Take the 50 shares from the example above, entry €50, stop €48, planned risk €100.
+
+- **Spread:** a €0.05 spread on 50 shares adds about €2.50, so the loss at the stop is roughly €102.50.
+- **Gap:** if the stock opens at €46.50, below your stop, the order fills there. The loss becomes 50 × €3.50 = €175, or 1.75% of the account instead of 1%.
+- **Open risk cap:** with a 3% ceiling on €10,000 you can hold three €100 risks at once. A fourth trade waits until one closes or its stop moves to break-even.
+
+The rule still works; it simply needs a margin for costs and gaps, and a limit on how many risks you carry at the same time.
+
+## Frequently asked questions
+
+**Should beginners risk 1% or less?** 1% is a common ceiling, not a target. While you are learning, or while your statistics rest on few trades, 0.5% or less is a reasonable choice.
+
+**Does the rule change with leverage?** The formula is the same, but leverage lets you open positions far larger than your capital, so a mistake in the size costs more. With CFDs, forex and other leveraged products, most retail accounts lose money.
+
+**Do I recalculate the size on every trade?** Yes. Capital and stop distance change from trade to trade, so the number of units must change too.
+
 ## The bottom line
 
 Position sizing turns trading from a series of bets into a repeatable process: choose the risk, find the stop, and the quantity falls out of a division. It will not make you win more often, but it ensures you are still trading when your system starts working again.
 
-**Do it now:** open the [position size calculator](/en/tools#position-size), enter your next trade and compare the result with what you would have bought on instinct. Then download the [Pre-Trade Checklist](/en/checklist) and make it a habit.
+For how sizing connects to stops, expectancy and drawdown, read the [trading risk management guide](/en/blog/trading-risk-management-complete-guide).
+
+**Do it now:** open the [position size calculator](/en/tools/position-size-calculator), enter your next trade and compare the result with what you would have bought on instinct. Then download the [Pre-Trade Checklist](/en/checklist) and make it a habit.
